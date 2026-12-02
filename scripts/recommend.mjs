@@ -118,9 +118,18 @@ function recommend(catalog, opts) {
 
   const preset = catalog.presets[chosen.primaryPreset];
   const extraGuides = [];
-  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
+  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 0?1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
     extraGuides.push("companions/t-app-brand/SKILL.md");
   }
+
+  const readFirst = [
+    ...new Set([
+      "overrides/preferences.md",
+      preset.file,
+      ...(chosen.guideRefs || []),
+      ...extraGuides,
+    ]),
+  ];
 
   return {
     query: opts.query,
@@ -135,12 +144,7 @@ function recommend(catalog, opts) {
       id: chosen.primaryPreset,
       ...preset,
     },
-    readFirst: [
-      "overrides/preferences.md",
-      preset.file,
-      ...(chosen.guideRefs || []),
-      ...extraGuides,
-    ],
+    readFirst,
     engineRefs: chosen.engineRefs,
     rules: chosen.rules,
   };
@@ -186,6 +190,7 @@ function runSelfTest(catalog) {
     { query: "in an namecard va to roi cmyk 300 dpi", format: "cmyk-pdf", expect: "print-namecard-flyer" },
     { query: "ve so do kien truc cloud bang drawio", format: "drawio", expect: "architecture-diagram-drawio" },
     { query: "tao icon option 1 cho T-Voice app macos", format: "icns", expect: "t-app-brand-identity", expectReadFirst: "companions/t-app-brand/SKILL.md" },
+    { query: "Option 01 brand identity for T-Google Trial", format: "icns", expect: "t-app-brand-identity", expectReadFirst: "companions/t-app-brand/SKILL.md" },
   ];
 
   for (const p of probes) {
@@ -195,6 +200,9 @@ function runSelfTest(catalog) {
     }
     if (p.expectReadFirst && !out.readFirst.includes(p.expectReadFirst)) {
       errors.push(`Probe "${p.query}" missing readFirst "${p.expectReadFirst}"`);
+    }
+    if (new Set(out.readFirst).size !== out.readFirst.length) {
+      errors.push(`Probe "${p.query}" returned duplicate readFirst entries: ${out.readFirst.join(", ")}`);
     }
   }
 

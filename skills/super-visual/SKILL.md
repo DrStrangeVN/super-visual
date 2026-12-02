@@ -35,7 +35,7 @@ One entry point for creating **clean, restrained, high-craft visual assets**: AI
 
 | Lane | Scope & Intent | Entry File to Read | Notes |
 |---|---|---|---|
-| **1: Visual Presets & Recommender** | 5 preset tối giản & bộ đề xuất 16 nhóm trực quan | `companions/visual-presets/INDEX.md` · `companions/recommender/SKILL.md` | Chạy `super-visual-recommend` trước khi làm |
+| **1: Visual Presets & Recommender** | 5 preset tối giản & bộ đề xuất 17 nhóm trực quan | `companions/visual-presets/INDEX.md` · `companions/recommender/SKILL.md` | Chạy `super-visual-recommend` trước khi làm |
 | **2: AI Product Photo & Image Gen** | Nano Banana 2, Flux, GPT Image, chụp ảnh sản phẩm, retouch, blog cover | `engines/inference-visual/INDEX.md` · `engines/genmedia-image/INDEX.md` · `engines/dnd-visual-pack/INDEX.md` | Mở nhóm `image-gen/*` trong `dnd-visual-pack` |
 | **3: Thumbnails, OG & App Store Screens** | Thumbnail CTR cao, OG `1200×630`, banner web, App Store screenshots | `engines/inference-visual/INDEX.md` · `engines/brand-banner-pro/INDEX.md` | Né timestamp & kiểm tra tỷ lệ thu nhỏ |
 | **4: Apple App Icons & Brand SVG** | App Icon squircle iOS/macOS, `.icns`, logo SVG, T-App Option 01 brand | `companions/t-app-brand/SKILL.md` · `companions/app-icon-pipeline/SKILL.md` · `engines/ecc-visual-pack/INDEX.md` · `engines/logo-generator/SKILL.md` | Mọi `T-*` app tự động dùng Option 01 (`generate-t-app-brand.mjs`) |

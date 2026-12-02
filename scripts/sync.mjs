@@ -519,7 +519,7 @@ function validateRepo(manifest) {
     }
   }
 
-  for (const js of ["sync.mjs", "recommend.mjs"]) {
+  for (const js of ["sync.mjs", "recommend.mjs", "generate-t-app-brand.mjs"]) {
     const p = path.join(ROOT, "scripts", js);
     if (!fs.existsSync(p)) {
       errors.push(`Missing script: scripts/${js}`);

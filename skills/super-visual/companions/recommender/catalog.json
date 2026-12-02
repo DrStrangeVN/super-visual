@@ -388,14 +388,14 @@
       "formats": ["icns", "svg", "png"],
       "primaryPreset": "cupertino-app-icon",
       "keywords": [
-        "t-app", "tapp", "option 1", "cupertino liquid monolith", "t-trading", "t-switch",
+        "t-app", "tapp", "option 1", "option 01", "cupertino liquid monolith", "t-trading", "t-switch",
         "t-vpn", "t-crm", "t-money", "t-nexus", "t-tool", "t-mind", "t-task", "t-shopee",
         "t-tax", "t-office", "t-pdf", "t-sound", "t-studio", "t-capcut", "t-sub", "t-english",
-        "t-agent", "t-data", "t-sheerid", "t-proxy", "t-go", "t-vnindex"
+        "t-agent", "t-data", "t-sheerid", "t-proxy", "t-go", "t-vnindex",
+        "t-google trial", "t-gtrial", "t-mix studio", "t-mix", "t-event 3d", "t-event3d"
       ],
       "guideRefs": [
         "companions/t-app-brand/SKILL.md",
-        "companions/visual-presets/cupertino-app-icon.md",
         "companions/app-icon-pipeline/SKILL.md"
       ],
       "engineRefs": [

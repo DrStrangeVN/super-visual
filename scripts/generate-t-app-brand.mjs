@@ -312,13 +312,20 @@ function runSelfTest(registry) {
     const appDir = path.join(DEFAULT_OUT_ROOT, app.id);
     for (const fname of [
       "AppIcon.icns",
+      "macos-1024.svg",
+      "macos-light-1024.svg",
+      "macos-glass-1024.svg",
       "macos-1024.png",
       "macos-light-1024.png",
       "macos-glass-1024.png",
+      "ios-1024.svg",
+      "ios-dark-1024.svg",
+      "ios-tinted-1024.svg",
       "ios-1024.png",
       "ios-dark-1024.png",
       "ios-tinted-1024.png",
       "favicon.svg",
+      "mono-16.svg",
       "mono-18.png",
       "mono-36.png",
     ]) {
