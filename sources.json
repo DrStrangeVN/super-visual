@@ -1,0 +1,253 @@
+{
+  "enginesDir": "skills/super-visual/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "anthropic-visual": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/canvas-design",
+        "skills/algorithmic-art",
+        "skills/brand-guidelines"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "brand-banner-pro": {
+      "type": "git",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        ".claude/skills/banner-design",
+        ".claude/skills/brand"
+      ],
+      "copies": [
+        { "from": ".claude/skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "diagram-design": {
+      "type": "git",
+      "repo": "https://github.com/cathrynlavery/diagram-design.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "excludeDirs": ["assets"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "dnd-visual-pack": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": [
+        "image-design/ai-creative-studio-pro",
+        "image-design/ai-image-prompting",
+        "image-design/bg-removal",
+        "image-design/blog-image",
+        "image-design/diffusion-pro",
+        "image-design/generate-image",
+        "image-design/image-provider-guide",
+        "image-design/image-retoucher",
+        "image-design/company-logos",
+        "image-design/icon-system",
+        "image-design/illustration-style",
+        "image-design/logo-designer",
+        "image-design/infographic-designer",
+        "image-design/packaging-designer",
+        "image-design/patentfig",
+        "design-uiux/icon-designer",
+        "design-uiux/graphic-designer",
+        "design-uiux/draw-io",
+        "video-production/yt-package"
+      ],
+      "copies": [
+        { "from": "image-design/ai-creative-studio-pro", "to": "image-gen/ai-creative-studio-pro" },
+        { "from": "image-design/ai-image-prompting", "to": "image-gen/ai-image-prompting" },
+        { "from": "image-design/bg-removal", "to": "image-gen/bg-removal" },
+        { "from": "image-design/blog-image", "to": "image-gen/blog-image" },
+        { "from": "image-design/diffusion-pro", "to": "image-gen/diffusion-pro" },
+        { "from": "image-design/generate-image", "to": "image-gen/generate-image" },
+        { "from": "image-design/image-provider-guide", "to": "image-gen/image-provider-guide" },
+        { "from": "image-design/image-retoucher", "to": "image-gen/image-retoucher" },
+        { "from": "video-production/yt-package", "to": "image-gen/yt-package" },
+        { "from": "image-design/company-logos", "to": "brand-icons/company-logos" },
+        { "from": "image-design/icon-system", "to": "brand-icons/icon-system" },
+        { "from": "image-design/illustration-style", "to": "brand-icons/illustration-style" },
+        { "from": "image-design/logo-designer", "to": "brand-icons/logo-designer" },
+        { "from": "design-uiux/icon-designer", "to": "brand-icons/icon-designer" },
+        { "from": "design-uiux/graphic-designer", "to": "brand-icons/graphic-designer" },
+        { "from": "image-design/infographic-designer", "to": "diagrams-packaging/infographic-designer" },
+        { "from": "image-design/packaging-designer", "to": "diagrams-packaging/packaging-designer" },
+        { "from": "image-design/patentfig", "to": "diagrams-packaging/patentfig" },
+        { "from": "design-uiux/draw-io", "to": "diagrams-packaging/draw-io" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "drawio-skill": {
+      "type": "git",
+      "repo": "https://github.com/Agents365-ai/drawio-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/drawio-skill"],
+      "copies": [
+        { "from": "skills/drawio-skill", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "ecc-visual-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/ios-icon-gen",
+        "skills/brand-discovery",
+        "skills/brand-voice",
+        "skills/ui-canvas"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "excalidraw-diagram": {
+      "type": "git",
+      "repo": "https://github.com/coleam00/excalidraw-diagram-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "excludeDirs": [".git", ".github", "examples", "assets"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "genmedia-image": {
+      "type": "git",
+      "repo": "https://github.com/awesome-genmedia/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        ".agents/skills/image-generation",
+        ".agents/skills/image-editing",
+        ".agents/skills/image-upscaling",
+        ".agents/skills/background-removal"
+      ],
+      "copies": [
+        { "from": ".agents/skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "inference-visual": {
+      "type": "git",
+      "repo": "https://github.com/inference-sh/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "guides/design",
+        "guides/photo",
+        "tools/image"
+      ],
+      "copies": [
+        { "from": "guides/design", "to": "design-guides" },
+        { "from": "guides/photo", "to": "photo-guides" },
+        { "from": "tools/image", "to": "image-tools" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "logo-generator": {
+      "type": "git",
+      "repo": "https://github.com/op7418/logo-generator-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "excludeDirs": [".git", ".github", "examples"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "mermaid-excalidraw": {
+      "type": "git",
+      "repo": "https://github.com/softaworks/agent-toolkit.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/mermaid-diagrams",
+        "skills/excalidraw"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    }
+  },
+  "trackedRuntimes": {
+    "d2": {
+      "repo": "https://github.com/terrastruct/d2.git",
+      "branch": "master",
+      "role": "Modern declarative software architecture diagramming language"
+    },
+    "mermaid-cli": {
+      "repo": "https://github.com/mermaid-js/mermaid-cli.git",
+      "branch": "master",
+      "role": "CLI renderer for Mermaid flowcharts, sequence & ERD diagrams"
+    },
+    "excalidraw": {
+      "repo": "https://github.com/excalidraw/excalidraw.git",
+      "branch": "master",
+      "role": "Hand-drawn whiteboard diagram engine"
+    },
+    "drawio-mcp": {
+      "repo": "https://github.com/jgraph/drawio-mcp.git",
+      "branch": "main",
+      "role": "Official Draw.io MCP server for technical architecture diagrams"
+    },
+    "rembg": {
+      "repo": "https://github.com/danielgatis/rembg.git",
+      "branch": "main",
+      "role": "AI background removal CLI & Python library"
+    },
+    "sharp": {
+      "repo": "https://github.com/lovell/sharp.git",
+      "branch": "main",
+      "role": "High-speed Node.js image resizing, WebP/AVIF & sprite pipeline"
+    },
+    "imagemagick": {
+      "repo": "https://github.com/ImageMagick/ImageMagick.git",
+      "branch": "main",
+      "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI"
+    },
+    "resvg": {
+      "repo": "https://github.com/linebender/resvg.git",
+      "branch": "main",
+      "role": "High-precision Rust SVG-to-PNG renderer"
+    },
+    "lucide": {
+      "repo": "https://github.com/lucide-icons/lucide.git",
+      "branch": "main",
+      "role": "Minimal uniform stroke SVG icon set"
+    },
+    "real-esrgan": {
+      "repo": "https://github.com/xinntao/Real-ESRGAN.git",
+      "branch": "master",
+      "role": "AI image super-resolution & 4x upscaling"
+    }
+  }
+}

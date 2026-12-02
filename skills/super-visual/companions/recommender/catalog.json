@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "presets": {
+    "apple-studio-product": {
+      "name": "Apple Studio Product Photography",
+      "file": "companions/visual-presets/apple-studio-product.md",
+      "formatDefault": "png",
+      "styleNote": "2048x2048 (1:1) hoặc 16:9, ánh sáng softbox studio, nền #FFFFFF / #F5F5F7, bóng đổ tiếp xúc tự nhiên"
+    },
+    "youtube-high-ctr-clean": {
+      "name": "YouTube High-CTR Clean Thumbnail",
+      "file": "companions/visual-presets/youtube-high-ctr-clean.md",
+      "formatDefault": "png",
+      "styleNote": "1280x720 (16:9), tối đa 3-4 chữ lớn rõ dấu tiếng Việt, 1 chủ thể tách nền, né góc dưới-phải timestamp"
+    },
+    "cupertino-app-icon": {
+      "name": "Cupertino iOS 26 & macOS 26 App Icon",
+      "file": "companions/visual-presets/cupertino-app-icon.md",
+      "formatDefault": "icns",
+      "styleNote": "1024x1024 lưới an toàn squircle (chừa lề 15-18%), đủ bản Default/Dark/Tinted, test sắc nét ở 16px"
+    },
+    "swiss-editorial-diagram": {
+      "name": "Swiss Editorial Diagram & Architecture",
+      "file": "companions/visual-presets/swiss-editorial-diagram.md",
+      "formatDefault": "svg",
+      "styleNote": "Phẳng sạch không drop-shadow, nét 1-1.5px, đường nối vuông góc 90°, tối đa 1 màu nhấn"
+    },
+    "minimal-brand-identity": {
+      "name": "Minimal Brand SVG Logo & OG Banner",
+      "file": "companions/visual-presets/minimal-brand-identity.md",
+      "formatDefault": "svg",
+      "styleNote": "Thiết kế đơn sắc đen/trắng trước khi phối màu, đọc nét ở 16x16px, OG Banner 1200x630"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "product-photo-ecommerce",
+      "title": "Ảnh sản phẩm E-commerce & Studio Hero Photo",
+      "formats": ["png", "webp"],
+      "primaryPreset": "apple-studio-product",
+      "keywords": [
+        "anh san pham", "product photo", "ecommerce", "shopee", "shopify", "studio",
+        "mockup", "chup san pham", "hero image", "tmdt", "chup anh"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/apple-studio-product.md",
+        "companions/batch-image-pipeline/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/inference-visual/photo-guides/ai-product-photography/SKILL.md",
+        "engines/inference-visual/image-tools/nano-banana-2/SKILL.md",
+        "engines/dnd-visual-pack/image-gen/ai-creative-studio-pro/SKILL.md"
+      ],
+      "rules": [
+        "Giữ sản phẩm chiếm 75-85% khung hình 1:1 (2048x2048), nền trung tính #FFFFFF hoặc #F5F5F7",
+        "Mô tả chất liệu thật và ánh sáng softbox dịu; cấm tia sáng neon hoặc props rối mắt",
+        "Nén bản đăng web sang WebP/AVIF < 150 KB bằng sharp sau khi kiểm tra chất lượng"
+      ]
+    },
+    {
+      "id": "youtube-thumbnail",
+      "title": "YouTube Thumbnail & Video Cover Tối Giản",
+      "formats": ["png", "webp"],
+      "primaryPreset": "youtube-high-ctr-clean",
+      "keywords": [
+        "thumbnail", "youtube", "bia video", "cover video", "ctr", "yt thumbnail"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/youtube-high-ctr-clean.md"
+      ],
+      "engineRefs": [
+        "engines/inference-visual/design-guides/youtube-thumbnail-design/SKILL.md",
+        "engines/dnd-visual-pack/image-gen/yt-package/SKILL.md"
+      ],
+      "rules": [
+        "1280x720 px, tối đa 3-4 chữ tiếng Việt cỡ lớn rõ dấu, tương phản cực cao",
+        "Chỉ 1 chủ thể chính + 1 điểm nhấn thị giác; không nhồi sticker hay chữ nhỏ chi chít",
+        "Kiểm tra ở kích thước thu nhỏ 168x94 px và né góc dưới-phải bị timestamp che"
+      ]
+    },
+    {
+      "id": "app-icon-apple",
+      "title": "iOS 26 & macOS 26 App Icon (.icns / AppIcon.appiconset)",
+      "formats": ["icns", "png", "svg"],
+      "primaryPreset": "cupertino-app-icon",
+      "keywords": [
+        "app icon", "icns", "appicon", "ios icon", "macos icon", "squircle", "favicon"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/cupertino-app-icon.md",
+        "companions/app-icon-pipeline/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/ecc-visual-pack/ios-icon-gen/SKILL.md",
+        "engines/dnd-visual-pack/brand-icons/icon-system/SKILL.md"
+      ],
+      "rules": [
+        "Thiết kế 1024x1024 px, đặt ký hiệu chính trong vùng tròn an toàn 640-720 px (tránh cắt góc squircle)",
+        "Xuất đủ bản Default, Dark, Tinted/Liquid Glass và build thành AppIcon.icns qua iconutil",
+        "Test khả năng nhận diện ở kích thước 16x16 và 32x32 px"
+      ]
+    },
+    {
+      "id": "brand-logo-svg",
+      "title": "Logo Vector SVG & Bộ Nhận Diện Thương Hiệu Tối Giản",
+      "formats": ["svg", "png"],
+      "primaryPreset": "minimal-brand-identity",
+      "keywords": [
+        "logo", "thiet ke logo", "svg logo", "brand", "thuong hieu", "bo nhan dien", "brand kit", "wordmark"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/minimal-brand-identity.md",
+        "companions/app-icon-pipeline/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/logo-generator/SKILL.md",
+        "engines/inference-visual/design-guides/logo-design-guide/SKILL.md",
+        "engines/brand-banner-pro/brand/SKILL.md"
+      ],
+      "rules": [
+        "Thiết kế bản đơn sắc đen/trắng (#111111 / #FFFFFF) đạt chuẩn trước khi phối màu",
+        "Xuất SVG vector sạch <path>, test đọc nét ở 16x16 px (favicon)",
+        "Cấm biểu tượng sáo rỗng (bóng đèn, não, tên lửa cầu vồng)"
+      ]
+    },
+    {
+      "id": "social-banner-og",
+      "title": "Social Banner, Cover & Open Graph Image (1200×630)",
+      "formats": ["png", "webp", "svg"],
+      "primaryPreset": "minimal-brand-identity",
+      "keywords": [
+        "banner", "og image", "open graph", "cover facebook", "linkedin banner", "poster web", "social banner"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/minimal-brand-identity.md"
+      ],
+      "engineRefs": [
+        "engines/inference-visual/design-guides/og-image-design/SKILL.md",
+        "engines/brand-banner-pro/banner-design/SKILL.md"
+      ],
+      "rules": [
+        "OG Image chuẩn 1200x630 px, giữ nội dung trong vùng an toàn giữa 1000x500 px",
+        "Không dùng nền gradient lòe loẹt; ưu tiên chữ sắc nét + preview UI hoặc icon tối giản",
+        "Kiểm tra lề an toàn avatar che góc dưới-trái trên Facebook/LinkedIn cover"
+      ]
+    },
+    {
+      "id": "app-store-screenshots",
+      "title": "App Store / Mac App Store Showcase Screenshots",
+      "formats": ["png"],
+      "primaryPreset": "apple-studio-product",
+      "keywords": [
+        "app store", "screenshot", "screenshots", "anh man hinh app", "store listing", "mac app store"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/apple-studio-product.md"
+      ],
+      "engineRefs": [
+        "engines/inference-visual/design-guides/app-store-screenshots/SKILL.md",
+        "engines/ecc-visual-pack/ui-canvas/SKILL.md"
+      ],
+      "rules": [
+        "Chuẩn kích thước Apple 6.9-inch (1320x2868) / 6.7-inch (1290x2796) / macOS (2880x1800)",
+        "Mỗi ảnh 1 tính năng chủ đạo + tiêu đề 3-5 chữ ngắn gọn phía trên khung thiết bị sạch",
+        "Ưu tiên ảnh chụp UI thật của app trên nền trung tính dịu mắt"
+      ]
+    },
+    {
+      "id": "architecture-diagram-drawio",
+      "title": "Sơ đồ Kiến trúc Hệ thống & Cloud Editable (.drawio)",
+      "formats": ["drawio", "svg", "png"],
+      "primaryPreset": "swiss-editorial-diagram",
+      "keywords": [
+        "drawio", "draw.io", "so do kien truc", "architecture diagram", "cloud", "aws",
+        "kubernetes", "microservice", "he thong", "network diagram"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/swiss-editorial-diagram.md"
+      ],
+      "engineRefs": [
+        "engines/drawio-skill/SKILL.md",
+        "engines/dnd-visual-pack/diagrams-packaging/draw-io/SKILL.md"
+      ],
+      "rules": [
+        "Xuất file .drawio XML hợp lệ có thể mở sửa lại trực tiếp trong diagrams.net",
+        "Dùng đường nối vuông góc 90°, tránh dây cắt ngang qua nhãn hộp",
+        "Phân nhóm theo cluster/VPC với khoảng cách đều và tối đa 1 màu nhấn cho critical path"
+      ]
+    },
+    {
+      "id": "editorial-diagram-svg",
+      "title": "Sơ đồ HTML + SVG Chuẩn Biên tập (54 Loại Sơ đồ Sạch)",
+      "formats": ["svg", "png"],
+      "primaryPreset": "swiss-editorial-diagram",
+      "keywords": [
+        "diagram", "so do", "flowchart", "luong xu ly", "sequence", "timeline", "html svg",
+        "patentfig", "kien truc svg"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/swiss-editorial-diagram.md"
+      ],
+      "engineRefs": [
+        "engines/diagram-design/INDEX.md",
+        "engines/dnd-visual-pack/diagrams-packaging/patentfig/SKILL.md"
+      ],
+      "rules": [
+        "Self-contained HTML + SVG không dùng drop-shadow nặng hay hộp cầu vồng",
+        "Nét khung 1-1.5px, padding hộp >= 12px, giữ chữ tiếng Việt không tràn khung",
+        "Render kiểm tra kích thước thực trước khi nhúng vào tài liệu hoặc web"
+      ]
+    },
+    {
+      "id": "whiteboard-excalidraw",
+      "title": "Sơ đồ Phác thảo Whiteboard (.excalidraw)",
+      "formats": ["excalidraw", "png", "svg"],
+      "primaryPreset": "swiss-editorial-diagram",
+      "keywords": [
+        "excalidraw", "whiteboard", "bang trang", "sketch diagram", "brainstorm diagram"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/swiss-editorial-diagram.md"
+      ],
+      "engineRefs": [
+        "engines/excalidraw-diagram/SKILL.md",
+        "engines/mermaid-excalidraw/excalidraw/SKILL.md"
+      ],
+      "rules": [
+        "Dùng hình khối ngữ nghĩa minh họa rõ luồng tư duy thay vì nhồi các hộp chữ giống hệt nhau",
+        "Giữ bảng màu dịu (2-3 tông pastel nhạt + chữ đậm tương phản cao)",
+        "Render kiểm tra chồng lấn nhãn trước khi xuất file"
+      ]
+    },
+    {
+      "id": "mermaid-docs-diagram",
+      "title": "Sơ đồ Mermaid cho Docs / GitHub / Notion (ERD, Sequence)",
+      "formats": ["svg", "png"],
+      "primaryPreset": "swiss-editorial-diagram",
+      "keywords": [
+        "mermaid", "erd", "database diagram", "sequence diagram", "markdown diagram", "gantt"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/swiss-editorial-diagram.md"
+      ],
+      "engineRefs": [
+        "engines/mermaid-excalidraw/mermaid-diagrams/SKILL.md"
+      ],
+      "rules": [
+        "Đặt ngoặc kép cho mọi nhãn chứa dấu ngoặc đơn hoặc ký tự đặc biệt tiếng Việt",
+        "Tách sơ đồ > 15 node thành nhiều sub-diagram nhỏ dễ đọc",
+        "Dùng theme trung tính sạch hợp cả Light và Dark mode trên GitHub"
+      ]
+    },
+    {
+      "id": "infographic-data-viz",
+      "title": "Infographic & Biểu đồ Dữ liệu Trực quan",
+      "formats": ["svg", "png"],
+      "primaryPreset": "swiss-editorial-diagram",
+      "keywords": [
+        "infographic", "bieu do", "data viz", "chart", "thong ke", "tom tat truc quan"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/swiss-editorial-diagram.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-visual-pack/diagrams-packaging/infographic-designer/SKILL.md",
+        "engines/inference-visual/design-guides/data-visualization/SKILL.md"
+      ],
+      "rules": [
+        "Gắn số liệu trực tiếp lên cột/điểm, bỏ đường kẻ lưới và khung viền thừa",
+        "Mỗi infographic có 1 cấu trúc đọc rõ ràng (Từ trên xuống hoặc Trái sang phải)",
+        "Luôn ghi chú nguồn dữ liệu ở chân ảnh"
+      ]
+    },
+    {
+      "id": "poster-editorial-canvas",
+      "title": "Poster, Bìa Sách & Tác phẩm Canvas Tối Giản",
+      "formats": ["png", "svg"],
+      "primaryPreset": "minimal-brand-identity",
+      "keywords": [
+        "poster", "bia sach", "book cover", "canvas", "tranh", "editorial art", "algorithmic art"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/minimal-brand-identity.md"
+      ],
+      "engineRefs": [
+        "engines/anthropic-visual/canvas-design/SKILL.md",
+        "engines/inference-visual/design-guides/book-cover-design/SKILL.md"
+      ],
+      "rules": [
+        "Chú trọng tỷ lệ khoảng trắng, lưới typography tinh tế và tối đa 2-3 màu phối",
+        "Không chép phong cách nghệ sĩ cụ thể; thiết kế hình khối nguyên bản",
+        "Kiểm tra cân bằng thị giác ở khoảng cách nhìn tổng thể"
+      ]
+    },
+    {
+      "id": "print-namecard-flyer",
+      "title": "In Ấn Namecard, Tờ rơi A5, Brochure A4, Voucher (CMYK 300 DPI)",
+      "formats": ["cmyk-pdf", "png"],
+      "primaryPreset": "minimal-brand-identity",
+      "keywords": [
+        "in an", "namecard", "danh thiep", "to roi", "flyer", "brochure", "catalogue",
+        "voucher", "cmyk", "300 dpi", "bleed", "print", "nha in"
+      ],
+      "guideRefs": [
+        "companions/print-prepress-vn/SKILL.md",
+        "companions/visual-presets/minimal-brand-identity.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-visual-pack/brand-icons/graphic-designer/SKILL.md",
+        "engines/anthropic-visual/brand-guidelines/SKILL.md"
+      ],
+      "rules": [
+        "Bắt buộc hệ màu CMYK, 300 DPI tại kích thước thật, chừa Bleed 3mm và Safe Zone 5mm",
+        "Chữ đen nhỏ dùng Pure Black K100 (C0 M0 Y0 K100) để sắc nét dấu tiếng Việt khi in offset",
+        "Outline toàn bộ font hoặc nhúng đủ font Unicode trước khi gửi nhà in"
+      ]
+    },
+    {
+      "id": "print-standee-packaging",
+      "title": "In Standee, Backdrop, Tem Nhãn & Bao bì Hộp (Die-line)",
+      "formats": ["cmyk-pdf", "png"],
+      "primaryPreset": "apple-studio-product",
+      "keywords": [
+        "standee", "backdrop", "bang ron", "bao bi", "packaging", "hop giay", "tem nhan",
+        "nhan dan", "dieline", "die-line"
+      ],
+      "guideRefs": [
+        "companions/print-prepress-vn/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-visual-pack/diagrams-packaging/packaging-designer/SKILL.md",
+        "engines/dnd-visual-pack/brand-icons/graphic-designer/SKILL.md"
+      ],
+      "rules": [
+        "Standee 60x160cm / 80x180cm ở 150 DPI thực; tem nhãn/bao bì 300 DPI + bleed 3mm",
+        "Tách riêng layer đường cấn/bế (Die-line) bằng màu Spot, không gộp vào ảnh nền",
+        "Kiểm tra mã QR và thông tin bắt buộc trên nhãn sản phẩm"
+      ]
+    },
+    {
+      "id": "character-illustration-sheet",
+      "title": "Minh họa Phong cách Phẳng & Character Sheet Đồng nhất",
+      "formats": ["png", "svg"],
+      "primaryPreset": "apple-studio-product",
+      "keywords": [
+        "minh hoa", "illustration", "character", "nhan vat", "mascot", "linh vat", "vector art"
+      ],
+      "guideRefs": [
+        "companions/visual-presets/apple-studio-product.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-visual-pack/brand-icons/illustration-style/SKILL.md",
+        "engines/inference-visual/design-guides/character-design-sheet/SKILL.md"
+      ],
+      "rules": [
+        "Khóa 1 phong cách nét/màu thống nhất cho toàn bộ nhân vật hoặc bộ minh họa",
+        "Dùng reference sheet khi sinh nhiều góc nhìn để không lệch trang phục/gương mặt",
+        "Tránh chi tiết rườm rà khi thu nhỏ làm avatar hoặc sticker"
+      ]
+    },
+    {
+      "id": "image-upscale-bg-remove",
+      "title": "Tách nền AI, Làm nét 4K (Upscale), Nén WebP/AVIF Hàng Loạt",
+      "formats": ["png", "webp"],
+      "primaryPreset": "apple-studio-product",
+      "keywords": [
+        "tach nen", "xoa nen", "remove bg", "rembg", "upscale", "lam net", "4k",
+        "nen anh", "webp", "resize", "batch image"
+      ],
+      "guideRefs": [
+        "companions/batch-image-pipeline/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/genmedia-image/background-removal/SKILL.md",
+        "engines/genmedia-image/image-upscaling/SKILL.md",
+        "engines/dnd-visual-pack/image-gen/image-retoucher/SKILL.md"
+      ],
+      "rules": [
+        "Tách nền bằng rembg rồi căn lại padding đều và bóng đổ mềm bằng ImageMagick/sharp",
+        "Sau khi upscale 4x bằng Real-ESRGAN, kiểm tra kỹ chữ in nhỏ trên nhãn không bị biến dạng",
+        "Nén bản web sang WebP/AVIF giữ dung lượng < 150 KB"
+      ]
+    }
+  ]
+}

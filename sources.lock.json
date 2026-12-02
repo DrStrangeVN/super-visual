@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T02:14:11.001Z",
+  "engines": {
+    "anthropic-visual": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commitDate": "2026-12-01T18:11:23-05:00",
+      "fileCount": 90
+    },
+    "brand-banner-pro": {
+      "type": "git",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
+      "commitDate": "2026-12-02T05:06:45+07:00",
+      "fileCount": 21
+    },
+    "diagram-design": {
+      "type": "git",
+      "repo": "https://github.com/cathrynlavery/diagram-design.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+      "commitDate": "2026-12-01T23:45:53Z",
+      "fileCount": 337
+    },
+    "dnd-visual-pack": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "fd0c17a5d9cb97d169946224d87d6c089fbe2c75",
+      "commitDate": "2026-11-30T12:45:19+07:00",
+      "fileCount": 34
+    },
+    "drawio-skill": {
+      "type": "git",
+      "repo": "https://github.com/Agents365-ai/drawio-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8cc0921caf00a9412b33cce6840c19dafae059bd",
+      "commitDate": "2026-12-01T13:32:59+08:00",
+      "fileCount": 79
+    },
+    "ecc-visual-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commitDate": "2026-11-19T20:13:45-05:00",
+      "fileCount": 16
+    },
+    "excalidraw-diagram": {
+      "type": "git",
+      "repo": "https://github.com/coleam00/excalidraw-diagram-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8646fcc9f74f38539c6cdb4c969723336a96ddcd",
+      "commitDate": "2026-03-01T07:36:15-06:00",
+      "fileCount": 9
+    },
+    "genmedia-image": {
+      "type": "git",
+      "repo": "https://github.com/awesome-genmedia/skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "commitDate": "2026-03-21T19:23:29-07:00",
+      "fileCount": 5
+    },
+    "inference-visual": {
+      "type": "git",
+      "repo": "https://github.com/inference-sh/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "7d428d0d24983303e0e5e8be5101278511701aee",
+      "commitDate": "2026-11-27T11:31:49+01:00",
+      "fileCount": 24
+    },
+    "logo-generator": {
+      "type": "git",
+      "repo": "https://github.com/op7418/logo-generator-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "bf4e9ac4d4428bda261afcfe981871ceb92d94e6",
+      "commitDate": "2026-04-16T00:41:24+08:00",
+      "fileCount": 12
+    },
+    "mermaid-excalidraw": {
+      "type": "git",
+      "repo": "https://github.com/softaworks/agent-toolkit.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "commitDate": "2026-03-05T13:46:24-03:00",
+      "fileCount": 12
+    }
+  },
+  "trackedRuntimes": {
+    "d2": {
+      "repo": "https://github.com/terrastruct/d2.git",
+      "branch": "master",
+      "role": "Modern declarative software architecture diagramming language",
+      "sha": "757b007ca026a4d6f315b6a87e3d2e4518231b61"
+    },
+    "drawio-mcp": {
+      "repo": "https://github.com/jgraph/drawio-mcp.git",
+      "branch": "main",
+      "role": "Official Draw.io MCP server for technical architecture diagrams",
+      "sha": "b7941af5541ba45edb72d6db164302294bf6cb40"
+    },
+    "excalidraw": {
+      "repo": "https://github.com/excalidraw/excalidraw.git",
+      "branch": "master",
+      "role": "Hand-drawn whiteboard diagram engine",
+      "sha": "30a4c631a5e4ffc1c1f9dab6a54b6dca495bc676"
+    },
+    "imagemagick": {
+      "repo": "https://github.com/ImageMagick/ImageMagick.git",
+      "branch": "main",
+      "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
+      "sha": "a71862e0e5754cbfe93b14c0ec4b178806a6d837"
+    },
+    "lucide": {
+      "repo": "https://github.com/lucide-icons/lucide.git",
+      "branch": "main",
+      "role": "Minimal uniform stroke SVG icon set",
+      "sha": "7541cdc742308767a270f9e3741d2f9d2a0661da"
+    },
+    "mermaid-cli": {
+      "repo": "https://github.com/mermaid-js/mermaid-cli.git",
+      "branch": "master",
+      "role": "CLI renderer for Mermaid flowcharts, sequence & ERD diagrams",
+      "sha": "1423a0d7967d275a9d360ba0617f569550827c8b"
+    },
+    "real-esrgan": {
+      "repo": "https://github.com/xinntao/Real-ESRGAN.git",
+      "branch": "master",
+      "role": "AI image super-resolution & 4x upscaling",
+      "sha": "a4abfb2979a7bbff3f69f58f58ae324608821e27"
+    },
+    "rembg": {
+      "repo": "https://github.com/danielgatis/rembg.git",
+      "branch": "main",
+      "role": "AI background removal CLI & Python library",
+      "sha": "61fca30e68a34082da41bbe6197f07bee0a7d36b"
+    },
+    "resvg": {
+      "repo": "https://github.com/linebender/resvg.git",
+      "branch": "main",
+      "role": "High-precision Rust SVG-to-PNG renderer",
+      "sha": "e627252fd9378872e71ec69b0dd1511d2200e744"
+    },
+    "sharp": {
+      "repo": "https://github.com/lovell/sharp.git",
+      "branch": "main",
+      "role": "High-speed Node.js image resizing, WebP/AVIF & sprite pipeline",
+      "sha": "0620059c5220777e913c4ad11282de9c4b4a4d79"
+    }
+  }
+}
