@@ -161,10 +161,36 @@ function buildFaviconSvg(glyphSvg, accentHex) {
 `;
 }
 
-function buildMonoTemplateSvg(glyphSvg, color = "#000000") {
+function buildMonoTemplateSvg(glyphSvg, color = "#000000", appId = "") {
+  let scale = 1.38;
+  let cx = 32;
+  let cy = 32;
+  if (appId === "t-vnindex") {
+    scale = 1.36;
+    cy = 30;
+  } else if (appId === "t-tool") {
+    scale = 1.64;
+    cx = 30;
+    cy = 30;
+  } else if (appId === "t-switch") {
+    scale = 1.48;
+    cy = 32.5;
+  } else if (appId === "t-mix") {
+    scale = 1.62;
+  } else if (appId === "t-vpn") {
+    scale = 1.66;
+    cy = 33;
+  } else if (["t-money", "t-sub", "t-english", "t-capcut", "t-go"].includes(appId)) {
+    scale = 1.44;
+  }
+  const strokeFactor = 1.20 / ((3.3 * scale * 18) / 64);
+  const thinGlyph = glyphSvg.replace(/stroke-width="([0-9.]+)"/g, (_, w) =>
+    `stroke-width="${(parseFloat(w) * strokeFactor).toFixed(2)}"`
+  );
+  const transform = `translate(32,32) scale(${scale}) translate(${-cx},${-cy})`;
   return `<svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
-  <g transform="translate(-4,-4) scale(1.125)" color="${color}">
-    ${glyphSvg}
+  <g transform="${transform}" color="${color}">
+    ${thinGlyph}
   </g>
 </svg>
 `;
@@ -249,7 +275,7 @@ function generateApps(appsList, pillars, outRoot, opts) {
     fs.writeFileSync(iosDarkSvg, buildIosSvg(app.glyphSvg, accent, "dark"));
     fs.writeFileSync(iosTintedSvg, buildIosSvg(app.glyphSvg, accent, "tinted"));
     fs.writeFileSync(faviconSvg, buildFaviconSvg(app.glyphSvg, accent));
-    fs.writeFileSync(monoSvg, buildMonoTemplateSvg(app.glyphSvg, "#000000"));
+    fs.writeFileSync(monoSvg, buildMonoTemplateSvg(app.glyphSvg, "#000000", app.id));
 
     const macDarkPng = path.join(appDir, "macos-1024.png");
     const macLightPng = path.join(appDir, "macos-light-1024.png");
@@ -259,6 +285,8 @@ function generateApps(appsList, pillars, outRoot, opts) {
     const iosTintedPng = path.join(appDir, "ios-tinted-1024.png");
     const mono18Png = path.join(appDir, "mono-18.png");
     const mono36Png = path.join(appDir, "mono-36.png");
+    const mono20Png = path.join(appDir, "mono-20.png");
+    const mono40Png = path.join(appDir, "mono-40.png");
 
     renderJobs.push([macDarkSvg, macDarkPng, 1024]);
     renderJobs.push([macLightSvg, macLightPng, 1024]);
@@ -268,6 +296,8 @@ function generateApps(appsList, pillars, outRoot, opts) {
     renderJobs.push([iosTintedSvg, iosTintedPng, 1024]);
     renderJobs.push([monoSvg, mono18Png, 18]);
     renderJobs.push([monoSvg, mono36Png, 36]);
+    renderJobs.push([monoSvg, mono20Png, 20]);
+    renderJobs.push([monoSvg, mono40Png, 40]);
 
     if (!opts.noIcns) {
       icnsJobs.push([macDarkPng, path.join(appDir, "AppIcon.icns"), app.id]);
@@ -328,6 +358,8 @@ function runSelfTest(registry) {
       "mono-16.svg",
       "mono-18.png",
       "mono-36.png",
+      "mono-20.png",
+      "mono-40.png",
     ]) {
       const fp = path.join(appDir, fname);
       if (!fs.existsSync(fp) || fs.statSync(fp).size < 100) {

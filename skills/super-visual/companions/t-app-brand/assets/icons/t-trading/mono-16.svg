@@ -1,5 +1,5 @@
 <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
-  <g transform="translate(-4,-4) scale(1.125)" color="#000000">
-    <path d="M16 42 L26 31 L34 36 L48 20" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 20 H48 V28" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="22" y1="20" x2="22" y2="29" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><line x1="34" y1="42" x2="34" y2="48" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  <g transform="translate(32,32) scale(1.38) translate(-32,-32)" color="#000000">
+    <path d="M16 42 L26 31 L34 36 L48 20" fill="none" stroke="currentColor" stroke-width="3.37" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 20 H48 V28" fill="none" stroke="currentColor" stroke-width="3.37" stroke-linecap="round" stroke-linejoin="round"/><line x1="22" y1="20" x2="22" y2="29" stroke="currentColor" stroke-width="3.00" stroke-linecap="round"/><line x1="34" y1="42" x2="34" y2="48" stroke="currentColor" stroke-width="3.00" stroke-linecap="round"/>
   </g>
 </svg>

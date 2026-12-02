@@ -63,4 +63,14 @@ node scripts/generate-t-app-brand.mjs --self-test
 - `AppIcon.icns` (all 10 native macOS `.iconset` resolutions via `sips` + `iconutil`)
 - `ios-1024.svg` / `ios-dark-1024.svg` / `ios-tinted-1024.svg` + corresponding `1024×1024` PNGs (full-bleed, ready for `AppIcon.appiconset`)
 - `favicon.svg` (adaptive Light/Dark `@media (prefers-color-scheme)`)
-- `mono-16.svg`, `mono-18.png`, `mono-36.png` (macOS Menu Bar `Template` icons)
+- `mono-16.svg`, `mono-18.png`, `mono-36.png` (macOS Menu Bar `Template` icons), plus optional `mono-20.png` / `mono-40.png`
+
+## 6. Mandatory 3-Surface Parity & macOS Menu Bar Standards
+
+Every T-App build or rebrand **must** synchronize all three visible icon surfaces simultaneously:
+1. **Dock & Finder:** `AppIcon.icns` (and `macos-1024.png` / `NSApp.applicationIconImage` if loaded at runtime).
+2. **Menu Bar Status Item (`MenuBarTemplate.png` + `MenuBarTemplate@2x.png`):**
+   - Optical size **`18 × 18 pt`** (`mono-18.png` `@1x`, `mono-36.png` `@2x`), visual glyph height **`~14–15 pt` (`~80–84%` canvas fill)**, thin normalized stroke weight **`~1.20 pt`** matching macOS system badges (`VI`, Control Center).
+   - Set `isTemplate = true` (and `.renderingMode(.template)` on SwiftUI `Image(nsImage:)` inside `MenuBarExtra`).
+   - **Never set `NSApp.appearance`** to `.aqua` / `.darkAqua` when a menu bar icon is active — forcing `NSApp.appearance` stamps `.aqua` onto macOS's `NSStatusBarWindow` and turns white template icons **solid black** on dark menu bars. Keep `NSApp.appearance = nil`, apply `appearance` only to app windows/popovers (skipping `"StatusBar"` windows), and set `statusItem.button?.appearance = nil; statusItem.button?.window?.appearance = nil`.
+3. **In-App Surfaces:** Navigation headers, sidebars, About sheets, Popovers, HTML/React SVGs (`BrandLogo.tsx`, `Icons.tsx`, `dashboard.html`, `popover.html`).

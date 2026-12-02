@@ -1,5 +1,5 @@
 <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
-  <g transform="translate(-4,-4) scale(1.125)" color="#000000">
-    <rect x="17" y="17" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="3.2"/><polygon points="28,25 40,32 28,39" fill="currentColor"/>
+  <g transform="translate(32,32) scale(1.38) translate(-32,-32)" color="#000000">
+    <rect x="17" y="17" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="3.00"/><polygon points="28,25 40,32 28,39" fill="currentColor"/>
   </g>
 </svg>
