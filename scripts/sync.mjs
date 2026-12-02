@@ -426,6 +426,11 @@ function validateRepo(manifest) {
     "print-prepress-vn/SKILL.md",
     "app-icon-pipeline/SKILL.md",
     "batch-image-pipeline/SKILL.md",
+    "t-app-brand/SKILL.md",
+    "t-app-brand/registry.json",
+    "t-app-brand/svg2png.swift",
+    "t-app-brand/tokens/t-app-brand-tokens.css",
+    "t-app-brand/tokens/TAppBrandTokens.swift",
   ];
   for (const rel of companions) {
     const p = path.join(skillRoot, "companions", rel);
@@ -534,7 +539,7 @@ function validateRepo(manifest) {
   }
   const count = Object.keys(manifest.engines).length;
   console.log(
-    `Validation passed: core SKILL.md, overrides, 5 companions, 5 visual presets, recommender catalog, lockfile, and all ${count} engines verified.`
+    `Validation passed: core SKILL.md, overrides, 6 companions, 5 visual presets, recommender catalog, lockfile, and all ${count} engines verified.`
   );
 }
 

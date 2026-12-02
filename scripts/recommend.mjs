@@ -117,6 +117,10 @@ function recommend(catalog, opts) {
   }
 
   const preset = catalog.presets[chosen.primaryPreset];
+  const extraGuides = [];
+  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
+    extraGuides.push("companions/t-app-brand/SKILL.md");
+  }
 
   return {
     query: opts.query,
@@ -135,6 +139,7 @@ function recommend(catalog, opts) {
       "overrides/preferences.md",
       preset.file,
       ...(chosen.guideRefs || []),
+      ...extraGuides,
     ],
     engineRefs: chosen.engineRefs,
     rules: chosen.rules,
@@ -180,12 +185,16 @@ function runSelfTest(catalog) {
     { query: "thiet ke app icon macos ios squircle icns", format: "icns", expect: "app-icon-apple" },
     { query: "in an namecard va to roi cmyk 300 dpi", format: "cmyk-pdf", expect: "print-namecard-flyer" },
     { query: "ve so do kien truc cloud bang drawio", format: "drawio", expect: "architecture-diagram-drawio" },
+    { query: "tao icon option 1 cho T-Voice app macos", format: "icns", expect: "t-app-brand-identity", expectReadFirst: "companions/t-app-brand/SKILL.md" },
   ];
 
   for (const p of probes) {
     const out = recommend(catalog, p);
     if (out.archetype.id !== p.expect) {
       errors.push(`Probe "${p.query}" expected "${p.expect}", got "${out.archetype.id}"`);
+    }
+    if (p.expectReadFirst && !out.readFirst.includes(p.expectReadFirst)) {
+      errors.push(`Probe "${p.query}" missing readFirst "${p.expectReadFirst}"`);
     }
   }
 
@@ -216,11 +225,11 @@ function main() {
   }
 
   if (opts.list) {
-    console.log("=== Minimalist Visual Presets (5) ===");
+    console.log(`=== Minimalist Visual Presets (${Object.keys(catalog.presets).length}) ===`);
     for (const [id, p] of Object.entries(catalog.presets)) {
       console.log(`  - ${id.padEnd(26)} ${p.name} [${p.formatDefault}]`);
     }
-    console.log("\n=== Visual Archetypes (16) ===");
+    console.log(`\n=== Visual Archetypes (${catalog.archetypes.length}) ===`);
     for (const a of catalog.archetypes) {
       console.log(`  - ${a.id.padEnd(28)} -> ${a.primaryPreset} [${a.formats.join(", ")}]`);
     }

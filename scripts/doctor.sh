@@ -47,7 +47,12 @@ for rel in \
   "visual-presets/minimal-brand-identity.md" \
   "print-prepress-vn/SKILL.md" \
   "app-icon-pipeline/SKILL.md" \
-  "batch-image-pipeline/SKILL.md"; do
+  "batch-image-pipeline/SKILL.md" \
+  "t-app-brand/SKILL.md" \
+  "t-app-brand/registry.json" \
+  "t-app-brand/svg2png.swift" \
+  "t-app-brand/tokens/t-app-brand-tokens.css" \
+  "t-app-brand/tokens/TAppBrandTokens.swift"; do
   if [ -f "$REPO_DIR/skills/super-visual/companions/$rel" ]; then
     echo "[OK]      companions/$rel"
   else
@@ -80,6 +85,14 @@ fi
 echo ""
 echo "=== Recommender Self-Test ==="
 if node "$REPO_DIR/scripts/recommend.mjs" --self-test; then
+  :
+else
+  ERRORS=$((ERRORS + 1))
+fi
+
+echo ""
+echo "=== T-App Brand System Self-Test ==="
+if node "$REPO_DIR/scripts/generate-t-app-brand.mjs" --self-test; then
   :
 else
   ERRORS=$((ERRORS + 1))

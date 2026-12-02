@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1024 1024" width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151923"/>
+      <stop offset="100%" stop-color="#0E1118"/>
+    </linearGradient>
+    <radialGradient id="amb" cx="50%" cy="88%" r="60%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#amb)"/>
+  <rect x="116" y="116" width="792" height="792" rx="180" fill="rgba(255,255,255,0.055)" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="10"/>
+  <circle cx="806" cy="218" r="36" fill="#F43F5E"/>
+  <g transform="translate(152,152) scale(11.25)" color="#F4F6FA">
+    <line x1="22" y1="18" x2="22" y2="46" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><line x1="32" y1="18" x2="32" y2="46" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><line x1="42" y1="18" x2="42" y2="46" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="22" cy="26" r="4" fill="currentColor"/><circle cx="32" cy="38" r="4" fill="currentColor"/><circle cx="42" cy="24" r="4" fill="currentColor"/>
+  </g>
+</svg>

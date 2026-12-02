@@ -88,7 +88,8 @@
       ],
       "guideRefs": [
         "companions/visual-presets/cupertino-app-icon.md",
-        "companions/app-icon-pipeline/SKILL.md"
+        "companions/app-icon-pipeline/SKILL.md",
+        "companions/t-app-brand/SKILL.md"
       ],
       "engineRefs": [
         "engines/ecc-visual-pack/ios-icon-gen/SKILL.md",
@@ -379,6 +380,31 @@
         "Tách nền bằng rembg rồi căn lại padding đều và bóng đổ mềm bằng ImageMagick/sharp",
         "Sau khi upscale 4x bằng Real-ESRGAN, kiểm tra kỹ chữ in nhỏ trên nhãn không bị biến dạng",
         "Nén bản web sang WebP/AVIF giữ dung lượng < 150 KB"
+      ]
+    },
+    {
+      "id": "t-app-brand-identity",
+      "title": "T-App Ecosystem Brand System (Option 01 — Cupertino Liquid Monolith)",
+      "formats": ["icns", "svg", "png"],
+      "primaryPreset": "cupertino-app-icon",
+      "keywords": [
+        "t-app", "tapp", "option 1", "cupertino liquid monolith", "t-trading", "t-switch",
+        "t-vpn", "t-crm", "t-money", "t-nexus", "t-tool", "t-mind", "t-task", "t-shopee",
+        "t-tax", "t-office", "t-pdf", "t-sound", "t-studio", "t-capcut", "t-sub", "t-english",
+        "t-agent", "t-data", "t-sheerid", "t-proxy", "t-go", "t-vnindex"
+      ],
+      "guideRefs": [
+        "companions/t-app-brand/SKILL.md",
+        "companions/visual-presets/cupertino-app-icon.md",
+        "companions/app-icon-pipeline/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/ecc-visual-pack/ios-icon-gen/SKILL.md"
+      ],
+      "rules": [
+        "Mọi T-App kế thừa Option 01 (Cupertino Liquid Monolith): Smoked Obsidian (#151923 -> #0E1118), inner frosted lens, 1px specular rim và đúng 1 chấm màu theo 5 Pillar",
+        "Chạy node scripts/generate-t-app-brand.mjs (--app <id> hoặc --new --id t-<slug> --pillar <finance|ai|system|business|media>) để xuất đủ .icns, iOS 1024px, favicon.svg và menu bar template",
+        "Cấm trộn 2 màu Pillar trong cùng 1 T-App hoặc vẽ lệch tỷ lệ lưới 64x64 (safe zone 16..48)"
       ]
     }
   ]

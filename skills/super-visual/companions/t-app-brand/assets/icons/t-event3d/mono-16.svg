@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-4,-4) scale(1.125)" color="#000000">
+    <path d="M32 15 L47 23.5 V40.5 L32 49 L17 40.5 V23.5 Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M17 23.5 L32 32 L47 23.5 M32 32 V49" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>
