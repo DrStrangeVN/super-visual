@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:01:30.858Z",
+  "updatedAt": "2026-12-06T14:53:20.705Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87",
-      "commitDate": "2026-12-06T11:05:30+07:00",
+      "sha": "10c940056cce709c05df020b40e7113d62b3a30e",
+      "commitDate": "2026-12-06T20:04:28+07:00",
       "fileCount": 21
     },
     "diagram-design": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "7fa4eac63927d33fce33e4fd834af612c4e850e8"
+      "sha": "71ca135b1c1f7d91b0601d2d01e3516fcdd02f9b"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,7 +130,7 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "597a2c8fcbfba4f99d3a4d3b0758c663eb18657c"
+      "sha": "d9c9e1cedb295af1f2357394464c486fd66be23f"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
