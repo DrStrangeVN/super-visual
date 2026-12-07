@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:35:18.541Z",
+  "updatedAt": "2026-12-07T17:53:20.736Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "10c940056cce709c05df020b40e7113d62b3a30e",
-      "commitDate": "2026-12-06T20:04:28+07:00",
+      "sha": "ad81b313fe9708039bde40a286605540bab736e9",
+      "commitDate": "2026-12-07T20:04:45+07:00",
       "fileCount": 21
     },
     "diagram-design": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "1c03c080a27e7337e1d3e00da63819228e6aa9e5"
+      "sha": "e2d4ed1e7e86df1d4a26a0d141e59df003f37804"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,19 +130,19 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "4ad1c828a43f06a0526ac9c72d8a07031bce9891"
+      "sha": "b368c3bb37b29b7dcd583c6daf4e186eb3cb6053"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "2366eeb557122ec545ef55ac57632bea3f4ecded"
+      "sha": "da36960d135080a38245b13c06555844d914d274"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "2f44fd7ca3943a86f73de4416ab316c8261eb232"
+      "sha": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -166,13 +166,13 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "bb15b793c181bcc723222d3cb59dd5d3c7e6ca82"
+      "sha": "f0a35db1af32891d2b513e148cf0a05849b6c310"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
       "branch": "main",
       "role": "High-speed Node.js image resizing, WebP/AVIF & sprite pipeline",
-      "sha": "bfea2261a2fe75c4557c49c7570c77bd35ee8e82"
+      "sha": "c9234b9b5c8a70b272a5468b008a2c86558039c0"
     }
   }
 }
