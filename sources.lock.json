@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:53:20.705Z",
+  "updatedAt": "2026-12-07T01:35:18.541Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d493a68c765801dc4dd656f023d30534df41f51a",
-      "commitDate": "2026-12-05T21:19:25Z",
+      "sha": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+      "commitDate": "2026-12-06T17:35:53Z",
       "fileCount": 337
     },
     "dnd-visual-pack": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "71ca135b1c1f7d91b0601d2d01e3516fcdd02f9b"
+      "sha": "1c03c080a27e7337e1d3e00da63819228e6aa9e5"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,13 +130,13 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "d9c9e1cedb295af1f2357394464c486fd66be23f"
+      "sha": "4ad1c828a43f06a0526ac9c72d8a07031bce9891"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "cbdf71e5bad485144ad0b59ac31e9d311cbc4670"
+      "sha": "2366eeb557122ec545ef55ac57632bea3f4ecded"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
