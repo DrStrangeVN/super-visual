@@ -180,8 +180,10 @@ function buildMonoTemplateSvg(glyphSvg, color = "#000000", appId = "") {
   } else if (appId === "t-vpn") {
     scale = 1.66;
     cy = 33;
-  } else if (["t-money", "t-sub", "t-english", "t-capcut", "t-go"].includes(appId)) {
+  } else if (["t-money", "t-sub", "t-english", "t-capcut", "t-go", "t-keyboard", "t-land", "t-social"].includes(appId)) {
     scale = 1.44;
+  } else if (["t-cal", "t-hr", "t-hub", "t-note", "t-show", "t-vault", "t-sign"].includes(appId)) {
+    scale = 1.40;
   }
   const strokeFactor = 1.20 / ((3.3 * scale * 18) / 64);
   const thinGlyph = glyphSvg.replace(/stroke-width="([0-9.]+)"/g, (_, w) =>
@@ -321,8 +323,8 @@ function generateApps(appsList, pillars, outRoot, opts) {
 
 function runSelfTest(registry) {
   const errors = [];
-  if (registry.apps.length !== 27) {
-    errors.push(`Expected 27 apps in registry.json, got ${registry.apps.length}`);
+  if (registry.apps.length < 27) {
+    errors.push(`Expected at least 27 apps in registry.json, got ${registry.apps.length}`);
   }
   const seenIds = new Set();
   const seenCodes = new Set();

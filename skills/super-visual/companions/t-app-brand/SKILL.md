@@ -1,11 +1,11 @@
 ---
 name: t-app-brand
-description: Official T-App Ecosystem Brand System (Option 01 — Cupertino Liquid Monolith) for all 27 current T-Apps and every future T-App. Owns canonical registry, 5 pillar accents, SVG/PNG/.icns/iOS AppIcon generator, and SwiftUI/CSS tokens.
+description: Official T-App Ecosystem Brand System (Option 01 — Cupertino Liquid Monolith) for all 37 current T-Apps and every future T-App. Owns canonical registry, 5 pillar accents, SVG/PNG/.icns/iOS AppIcon generator, and SwiftUI/CSS tokens.
 ---
 
 # T-App Brand System — Option 01: Cupertino Liquid Monolith
 
-Canonical brand identity for Trí's entire T-App ecosystem (27+ apps across macOS 26 Tahoe, iOS 26, and Web). Every new or existing `T-*` app **must** inherit this specification automatically when `super-visual` is invoked.
+Canonical brand identity for Trí's entire T-App ecosystem (37+ apps across macOS 26 Tahoe, iOS 26, and Web). Every new or existing `T-*` app **must** inherit this specification automatically when `super-visual` is invoked.
 
 ## 1. Visual Architecture (Option 01)
 
@@ -20,11 +20,11 @@ Canonical brand identity for Trí's entire T-App ecosystem (27+ apps across macO
 
 | Pillar ID | Pillar Name | Accent Name | HEX | Representative T-Apps |
 |---|---|---|---|---|
-| `finance` | Finance & Markets | Emerald Studio | `#10B981` | T-Trading, T-VNindex, T-Money, T-Tax |
-| `ai` | AI & Automation | Cupertino Blue | `#0A84FF` | T-Switch, T-Nexus, T-Agent, T-Data, T-Google Trial, T-Sheerid |
-| `system` | Network & System | Signal Cyan | `#06B6D4` | T-VPN, T-Proxy, T-Tool, T-Go |
-| `business` | Business & Office | Warm Amber | `#F59E0B` | T-CRM, T-Office, T-PDF, T-Mind, T-Task, T-Shopee |
-| `media` | Media & Learning | Studio Coral | `#F43F5E` | T-Mix Studio, T-Sound, T-Event 3D, T-Studio, T-CapCut, T-Sub, T-English |
+| `finance` | Finance & Markets | Emerald Studio | `#10B981` | T-Trading, T-VNindex, T-Money, T-Tax, T-Land |
+| `ai` | AI & Automation | Cupertino Blue | `#0A84FF` | T-Switch, T-Nexus, T-Agent, T-Data, T-Google Trial, T-Sheerid, T-Hub, T-Cal |
+| `system` | Network & System | Signal Cyan | `#06B6D4` | T-VPN, T-Proxy, T-Tool, T-Go, T-Vault, T-Keyboard |
+| `business` | Business & Office | Warm Amber | `#F59E0B` | T-CRM, T-Office, T-PDF, T-Mind, T-Task, T-Shopee, T-Note, T-Sign, T-HR |
+| `media` | Media & Learning | Studio Coral | `#F43F5E` | T-Mix Studio, T-Sound, T-Event 3D, T-Studio, T-CapCut, T-Sub, T-English, T-Show, T-Social |
 
 ## 3. Master Emblem & Wordmark Lockup
 
@@ -38,7 +38,7 @@ Canonical registry: `companions/t-app-brand/registry.json`
 Tokens: `companions/t-app-brand/tokens/t-app-brand-tokens.css` & `tokens/TAppBrandTokens.swift`
 
 ```bash
-# Regenerate all 27 T-Apps (SVG + 1024px PNG + .icns + iOS Dark/Tinted + favicon + menu bar)
+# Regenerate all 37 T-Apps (SVG + 1024px PNG + .icns + iOS Dark/Tinted + favicon + menu bar)
 node scripts/generate-t-app-brand.mjs --all
 
 # Regenerate one registered T-App

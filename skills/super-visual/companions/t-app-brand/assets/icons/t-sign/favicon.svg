@@ -1,0 +1,31 @@
+<svg viewBox="0 0 128 128" width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg-top { stop-color: #151923; }
+    .bg-bot { stop-color: #0E1118; }
+    .lens { fill: rgba(255,255,255,0.06); stroke: rgba(255,255,255,0.12); }
+    .glyph { color: #F4F6FA; }
+    @media (prefers-color-scheme: light) {
+      .bg-top { stop-color: #FFFFFF; }
+      .bg-bot { stop-color: #E8ECF3; }
+      .lens { fill: rgba(255,255,255,0.70); stroke: rgba(15,23,42,0.10); }
+      .glyph { color: #111827; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" class="bg-top"/>
+      <stop offset="100%" class="bg-bot"/>
+    </linearGradient>
+    <radialGradient id="famb" cx="50%" cy="88%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#fbg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#famb)"/>
+  <rect x="18" y="18" width="92" height="92" rx="21" class="lens" stroke-width="1.4"/>
+  <circle cx="96" cy="30" r="4.8" fill="#F59E0B"/>
+  <g transform="translate(22,22) scale(1.3125)" class="glyph">
+    <path d="M35.5 15.5 L44.5 24.5 L29.5 39.5 L19 41 L20.5 30.5 Z" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round"/><line x1="19.5" y1="40.5" x2="31.5" y2="28.5" stroke="currentColor" stroke-width="3.0" stroke-linecap="round"/><circle cx="31.5" cy="28.5" r="2.4" fill="currentColor"/><path d="M17 47.5 H47" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" opacity="0.86"/>
+  </g>
+</svg>
