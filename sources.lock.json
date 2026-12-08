@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T17:53:20.736Z",
+  "updatedAt": "2026-12-08T01:35:16.550Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "bba73a8115d619bf7b48256b1bf81d5351f26463",
-      "commitDate": "2026-12-06T17:35:53Z",
+      "sha": "1bb5245b95b6c61cc66e616e13005cb8ded7ad36",
+      "commitDate": "2026-12-07T22:42:40Z",
       "fileCount": 337
     },
     "dnd-visual-pack": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "e2d4ed1e7e86df1d4a26a0d141e59df003f37804"
+      "sha": "8bd29c3b6895032b9a019abed7136186245779ac"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,13 +130,13 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "b368c3bb37b29b7dcd583c6daf4e186eb3cb6053"
+      "sha": "c22fb7990998bc16cc5643b5e91f071032e25fb2"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "da36960d135080a38245b13c06555844d914d274"
+      "sha": "6a54e41140f4f865128b453cfd00b85a563609f3"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "f0a35db1af32891d2b513e148cf0a05849b6c310"
+      "sha": "b923c756ac3fbbbac9d456a1485bdd8158438b7f"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
