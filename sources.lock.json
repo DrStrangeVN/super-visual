@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:35:16.550Z",
+  "updatedAt": "2026-12-08T17:27:38.229Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ad81b313fe9708039bde40a286605540bab736e9",
-      "commitDate": "2026-12-07T20:04:45+07:00",
+      "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
+      "commitDate": "2026-12-08T20:04:41+07:00",
       "fileCount": 21
     },
     "diagram-design": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1bb5245b95b6c61cc66e616e13005cb8ded7ad36",
-      "commitDate": "2026-12-07T22:42:40Z",
+      "sha": "6b8ce869315da52c66f9b396fdaeeb0792281949",
+      "commitDate": "2026-12-08T11:13:17Z",
       "fileCount": 337
     },
     "dnd-visual-pack": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "8bd29c3b6895032b9a019abed7136186245779ac"
+      "sha": "35bfd2b2761388e78daf63ed5356b494fba53769"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,13 +130,13 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "c22fb7990998bc16cc5643b5e91f071032e25fb2"
+      "sha": "f50332d53b64180fa3907308a477120cf9559632"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "6a54e41140f4f865128b453cfd00b85a563609f3"
+      "sha": "4d312f4f1543faa1d941e69bc51f590eb198dbf3"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -160,13 +160,13 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "e5126449265131d794fa441263b2f3f9df1b78db"
+      "sha": "d62223461d602a5cf4d6d85495873f0f57359bfc"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "b923c756ac3fbbbac9d456a1485bdd8158438b7f"
+      "sha": "65db651c3944276693b87da04313940f345ccdc4"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
