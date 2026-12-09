@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:27:38.229Z",
+  "updatedAt": "2026-12-09T01:34:38.783Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
-      "commitDate": "2026-12-08T20:04:41+07:00",
+      "sha": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
+      "commitDate": "2026-12-09T08:09:35+07:00",
       "fileCount": 21
     },
     "diagram-design": {
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6b8ce869315da52c66f9b396fdaeeb0792281949",
-      "commitDate": "2026-12-08T11:13:17Z",
-      "fileCount": 337
+      "sha": "28471cd234817497e551aac4bbbdd4120ea800ef",
+      "commitDate": "2026-12-09T01:13:57Z",
+      "fileCount": 340
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "35bfd2b2761388e78daf63ed5356b494fba53769"
+      "sha": "224625db19bb9d2e30437fa5eb68088317acb619"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "4d312f4f1543faa1d941e69bc51f590eb198dbf3"
+      "sha": "365c1520141188dc31f24d483683917adba01789"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "65db651c3944276693b87da04313940f345ccdc4"
+      "sha": "8fbbdf20d8701db2ec723d8195e9c2aff763d18d"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
