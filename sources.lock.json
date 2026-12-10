@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T19:41:58.199Z",
+  "updatedAt": "2026-12-10T21:38:45.156Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "7a2be2524d438f1b9518172cdefcafde63d8ef9a",
-      "commitDate": "2026-12-10T02:06:16+07:00",
+      "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+      "commitDate": "2026-12-10T14:06:18+07:00",
       "fileCount": 21
     },
     "diagram-design": {
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "650f6f83ce6c3047c8823f8ea0e4aec343c28dd8",
-      "commitDate": "2026-12-09T18:52:16Z",
-      "fileCount": 340
+      "sha": "0bd2a545bc49e011805617f9cf0a83c2b7eba4b6",
+      "commitDate": "2026-12-10T21:35:22Z",
+      "fileCount": 341
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "4b05df22fe83e7c709c1b6516747ae07f10a2fcb",
-      "commitDate": "2026-12-05T08:29:01+08:00",
+      "sha": "c82f4270f76695f670d3f899089964daedcae15f",
+      "commitDate": "2026-12-10T23:11:52+08:00",
       "fileCount": 79
     },
     "ecc-visual-pack": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "114adae06eff151811472ec6bbd4c87d7f2641aa"
+      "sha": "d56d14f55c8b433046c7e39dffc0e171a6c443b6"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "f829418ddcca130e684c2c72f1fb84358a4fc863"
+      "sha": "d6324a1c02fe3bb1ce52f929d68e6750eb4975c7"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "c7977adf07596b573bb01ff83e9c29501d1e341b"
+      "sha": "a0a9aa6f81ba6d9edce3d93eef9ca1326d24b3a0"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "df5c92f939fffd910caddbef06173268f813bbe5"
+      "sha": "2d7be395cd63e79e14a4b6cf3b368907515b9bde"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
