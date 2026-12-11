@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T21:38:45.156Z",
+  "updatedAt": "2026-12-11T01:35:37.269Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0bd2a545bc49e011805617f9cf0a83c2b7eba4b6",
-      "commitDate": "2026-12-10T21:35:22Z",
+      "sha": "00d7c9184b119eb91205d659e19917bd97c5720e",
+      "commitDate": "2026-12-10T22:18:59Z",
       "fileCount": 341
     },
     "dnd-visual-pack": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "d56d14f55c8b433046c7e39dffc0e171a6c443b6"
+      "sha": "d4eb674ccc4c2d22e134d00d189e2e058ac3d0f1"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "d6324a1c02fe3bb1ce52f929d68e6750eb4975c7"
+      "sha": "be9b4aabb849562d9b1c82971c411f2cf96de9f4"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
