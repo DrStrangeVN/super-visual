@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:35:37.269Z",
+  "updatedAt": "2026-12-11T22:40:03.377Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "c82f4270f76695f670d3f899089964daedcae15f",
-      "commitDate": "2026-12-10T23:11:52+08:00",
+      "sha": "69013785844297f4604f77e2381026702688ea1c",
+      "commitDate": "2026-12-11T09:50:44+08:00",
       "fileCount": 79
     },
     "ecc-visual-pack": {
@@ -88,8 +88,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
-      "commitDate": "2026-12-09T11:07:16+01:00",
+      "sha": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
+      "commitDate": "2026-12-11T12:16:06+01:00",
       "fileCount": 24
     },
     "logo-generator": {
@@ -118,31 +118,31 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "d4eb674ccc4c2d22e134d00d189e2e058ac3d0f1"
+      "sha": "3ba5adc42192809754bd89f3df38f6271c675a25"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "a180a6306781f224fd7108e0c634b9a9d698202b"
+      "sha": "3e5f7b38257b6a2d9fd33e7d1892afce8d68adfb"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "02fbf77ded170d9405ca7c4b94f30c4652d8278a"
+      "sha": "0d9da45cd4662f75a024acaf31d35f4384b1df40"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "be9b4aabb849562d9b1c82971c411f2cf96de9f4"
+      "sha": "bac61747c64c533de3642c79e0eddbead6c98ada"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "a0a9aa6f81ba6d9edce3d93eef9ca1326d24b3a0"
+      "sha": "bc3f40176b3c9a1a1a926652a1c4de414d8d6356"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "2d7be395cd63e79e14a4b6cf3b368907515b9bde"
+      "sha": "6a26dd99ff6044064ecec559cbef402807227954"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
