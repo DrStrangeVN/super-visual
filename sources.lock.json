@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:35:53.158Z",
+  "updatedAt": "2026-12-12T21:16:57.582Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,9 +18,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a",
-      "commitDate": "2026-12-10T14:06:18+07:00",
-      "fileCount": 21
+      "sha": "d638695a5f42a9ccf347025b6703872183d86f1d",
+      "commitDate": "2026-12-12T20:07:11+07:00",
+      "fileCount": 22
     },
     "diagram-design": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "65ed6104138fe07f21a5dd044241b81fa58d91a3",
-      "commitDate": "2026-12-11T23:36:20Z",
+      "sha": "e20b076bccc7f7a648e5b697bc3f45b288bd7b4b",
+      "commitDate": "2026-12-12T21:08:27Z",
       "fileCount": 343
     },
     "dnd-visual-pack": {
@@ -118,25 +118,25 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "3ba5adc42192809754bd89f3df38f6271c675a25"
+      "sha": "81fa475bb20fedc54f1ad78ad206c9cb1e469aa9"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "3e5f7b38257b6a2d9fd33e7d1892afce8d68adfb"
+      "sha": "8b465de2f3a619014401651c8821c9935633c661"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "0d9da45cd4662f75a024acaf31d35f4384b1df40"
+      "sha": "a0351b808cc3c41286da8f0f0cc5e746dc7cccca"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "c6056e13fc54bf29168b13464ec668e38b7372d6"
+      "sha": "2b5e67603dc471aff76df9a5523a712e897ce9fb"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "8fbbdf20d8701db2ec723d8195e9c2aff763d18d"
+      "sha": "b71631c6c154cf1b3462d83b904644f3fd5dac4f"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
