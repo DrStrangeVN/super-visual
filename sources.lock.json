@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T22:40:03.377Z",
+  "updatedAt": "2026-12-12T01:35:53.158Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "00d7c9184b119eb91205d659e19917bd97c5720e",
-      "commitDate": "2026-12-10T22:18:59Z",
-      "fileCount": 341
+      "sha": "65ed6104138fe07f21a5dd044241b81fa58d91a3",
+      "commitDate": "2026-12-11T23:36:20Z",
+      "fileCount": 343
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "bac61747c64c533de3642c79e0eddbead6c98ada"
+      "sha": "c6056e13fc54bf29168b13464ec668e38b7372d6"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
