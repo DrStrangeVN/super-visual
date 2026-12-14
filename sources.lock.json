@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:35:15.311Z",
+  "updatedAt": "2026-12-14T23:54:10.668Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "dc798091282c826f85948d65968ac75492e62b9d",
-      "commitDate": "2026-12-13T20:04:23+07:00",
+      "sha": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
+      "commitDate": "2026-12-15T02:05:50+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "049fc8b58d4063bf6727c540805edfcf9fe1ad44",
-      "commitDate": "2026-12-13T23:02:43Z",
+      "sha": "649625125295c9befca4151a6c06838d2f735fd4",
+      "commitDate": "2026-12-14T10:47:12Z",
       "fileCount": 343
     },
     "dnd-visual-pack": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-      "commitDate": "2026-11-19T20:13:45-05:00",
+      "sha": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
+      "commitDate": "2026-12-14T13:05:52-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "3d849a59648fb4d77c120907c1b0c66abb06c4ae"
+      "sha": "01067602cd71344c77787ecacea5d04a3f97804e"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,19 +130,19 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "3eeb6026bc7f25884491fbadc1941aaffe0ed104"
+      "sha": "a97628b79786b2c42dd044c5bcb587a1edc72960"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "62c71e426dbe1316ba070be37f9d74c8b51e3556"
+      "sha": "d194390242a240c30f7af4b12490199ecf898038"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "bc3f40176b3c9a1a1a926652a1c4de414d8d6356"
+      "sha": "bc51ac0a163097ffa144d17a99bde0e8c145f7fa"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
