@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T01:45:06.558Z",
+  "updatedAt": "2026-12-16T16:29:15.252Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "221ca2ca90b6df76718e14ba60e00266eefb4fd1",
-      "commitDate": "2026-12-16T08:05:39+07:00",
+      "sha": "0bf07719b412086693192540fadcb6a25da4cea3",
+      "commitDate": "2026-12-16T23:04:59+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "cee7911352cb54836041a4ca697327f613a1e007"
+      "sha": "59809336466cd0015cebbc91aa13848264d37b36"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "9dcf8f2e0afe02b6595f7d387d1eaac0179ebc1c"
+      "sha": "5c684d7852ae1d0b8b1bd3d210d284d492438b0a"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "be85796d945d8cdbda1a65a811d5ed3fb1dc423f"
+      "sha": "4efd7845f98665cbc764c055fa90f3ac526ffc90"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
