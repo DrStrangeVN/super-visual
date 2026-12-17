@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:29:15.252Z",
+  "updatedAt": "2026-12-17T12:05:32.049Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0bf07719b412086693192540fadcb6a25da4cea3",
-      "commitDate": "2026-12-16T23:04:59+07:00",
+      "sha": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+      "commitDate": "2026-12-17T11:04:58+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
-      "commitDate": "2026-12-15T15:34:03-05:00",
+      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
+      "commitDate": "2026-12-17T04:53:14-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -88,8 +88,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
-      "commitDate": "2026-12-11T12:16:06+01:00",
+      "sha": "ad7935d9a1972c81b87fa00deb27869b0524e371",
+      "commitDate": "2026-12-17T10:38:29+01:00",
       "fileCount": 24
     },
     "logo-generator": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "59809336466cd0015cebbc91aa13848264d37b36"
+      "sha": "c5743ae065a80300ba6b7e98e7b005550a6ed8bf"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "5c684d7852ae1d0b8b1bd3d210d284d492438b0a"
+      "sha": "aadca8c167a50f52436585f6956dce8e440fcdbc"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "5f6a98c372937bdaf8097b1a2dcf8de3c6f3fbd4"
+      "sha": "b189c4195590cc75fe516c9acf91da0908158c94"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
