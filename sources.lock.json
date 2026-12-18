@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:05:32.049Z",
+  "updatedAt": "2026-12-18T01:37:50.792Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "commitDate": "2026-12-17T04:53:14-05:00",
+      "sha": "9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79",
+      "commitDate": "2026-12-17T11:35:02-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,31 +118,31 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "c5743ae065a80300ba6b7e98e7b005550a6ed8bf"
+      "sha": "bb92d826055f38d77469549eb1d5af8f50a30f99"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "8b465de2f3a619014401651c8821c9935633c661"
+      "sha": "ff097cca30c8de99c0c3233c1bccecc0220588f5"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "0d0121807d4ba7ec50b87f70f2cfcb9dc8817a91"
+      "sha": "69172518099dde53f96febec45971759576f4c3a"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "aadca8c167a50f52436585f6956dce8e440fcdbc"
+      "sha": "4abbee58dd90a46dcbd4fdb405733163a485ae48"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "4efd7845f98665cbc764c055fa90f3ac526ffc90"
+      "sha": "800d7ece06c5849706e449a2de95437cdc769bf8"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "b189c4195590cc75fe516c9acf91da0908158c94"
+      "sha": "7909db1d21ee9e4955f7607eade3f9ee7578b1b6"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
