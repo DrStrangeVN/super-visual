@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:46:40.267Z",
+  "updatedAt": "2026-12-19T01:40:39.030Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e",
-      "commitDate": "2026-12-18T14:04:42+07:00",
+      "sha": "babcba7506f82f64221d38b2899698dcd046bced",
+      "commitDate": "2026-12-18T23:04:34+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
-      "commitDate": "2026-12-16T00:51:16Z",
+      "sha": "ff5f21a83c6d9376c111024d0fa8f375c01627fd",
+      "commitDate": "2026-12-18T22:03:22Z",
       "fileCount": 343
     },
     "dnd-visual-pack": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "29d31383a52a0b0093455e20690a77fb15d77bcb",
-      "commitDate": "2026-12-13T08:43:12+08:00",
+      "sha": "bb6b351ea78e1ec8d97590050b3cd31cf2718df4",
+      "commitDate": "2026-12-18T22:35:18+08:00",
       "fileCount": 79
     },
     "ecc-visual-pack": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b0e25d51328206f43155691d772f06473fc3c18d",
-      "commitDate": "2026-12-18T06:23:25-05:00",
+      "sha": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commitDate": "2026-12-18T12:00:37-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "272597bc90922a4c492ea61880b50cd5ef9b7bd9"
+      "sha": "1ade34301869e5a1dde3f1cfbfdd780b0692145f"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,13 +130,13 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "69172518099dde53f96febec45971759576f4c3a"
+      "sha": "9743fa54f920249a594305c9306e8204b6dbeaf7"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "721a30228d2f07b4df752b8fcc6c242fc5ad9feb"
+      "sha": "8ae6f30466fbf48258352ed4288afc0187f01b4a"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "7909db1d21ee9e4955f7607eade3f9ee7578b1b6"
+      "sha": "cf67529c55045e4ba46667b3d679df81fd900366"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
