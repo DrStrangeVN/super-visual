@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:14:09.370Z",
+  "updatedAt": "2026-12-20T01:37:17.205Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c5ba382c024c4ed3a2d1afe72a7a3496067263f8",
-      "commitDate": "2026-12-19T17:04:32+07:00",
+      "sha": "80fd422b1306cf0f0680810561858a2c22d9f877",
+      "commitDate": "2026-12-20T05:04:51+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ff5f21a83c6d9376c111024d0fa8f375c01627fd",
-      "commitDate": "2026-12-18T22:03:22Z",
+      "sha": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
+      "commitDate": "2026-12-19T23:24:46Z",
       "fileCount": 343
     },
     "dnd-visual-pack": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "1ade34301869e5a1dde3f1cfbfdd780b0692145f"
+      "sha": "7675535a7937899f73e0d3378062c338f0eb6948"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "5020b7042cc8f330108c14010ab215bbac4c9e10"
+      "sha": "b50c2312f5b62e4a073eddb162d0077be8608b03"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "7d7be0c86e5337a3259a946eb7b9341f9b1b399b"
+      "sha": "4887bef605532e9f20574075879516c0face8cb1"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
