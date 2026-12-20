@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:37:17.205Z",
+  "updatedAt": "2026-12-20T11:23:22.038Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "80fd422b1306cf0f0680810561858a2c22d9f877",
-      "commitDate": "2026-12-20T05:04:51+07:00",
+      "sha": "8509e35047841af7ea840330e6b583047bdbb724",
+      "commitDate": "2026-12-20T11:07:37+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
-      "commitDate": "2026-12-19T05:14:38-05:00",
+      "sha": "831f8b447c4e58be4561bc9f26e576a9ddd23bd8",
+      "commitDate": "2026-12-20T05:40:43-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "7675535a7937899f73e0d3378062c338f0eb6948"
+      "sha": "2cda92cb8f205167376673382b477283f092110c"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "b50c2312f5b62e4a073eddb162d0077be8608b03"
+      "sha": "03a751d232990acd445a46f8a9a8b4a5dd99c078"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
