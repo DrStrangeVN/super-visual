@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:36:38.538Z",
+  "updatedAt": "2026-12-21T13:49:35.681Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "379cf5c88b5e7978040eb244b8e1ad684e4e63f6",
-      "commitDate": "2026-12-21T05:05:12+07:00",
+      "sha": "52f80ca2a9afda6bd8496ef2dfc51185c6f89034",
+      "commitDate": "2026-12-21T20:05:34+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "58749dcbb288910eafe63fe521fe4180beb05596",
-      "commitDate": "2026-12-20T10:03:28-05:00",
+      "sha": "59377aebb4b3051898d92774821ed35f4b14fce2",
+      "commitDate": "2026-12-21T08:22:24-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "29cc89f781c5afbde66d634ea71880e24d6e112a"
+      "sha": "d6a927d34574f629e7dbf1b586f4452dbddc26cd"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -142,7 +142,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "800d7ece06c5849706e449a2de95437cdc769bf8"
+      "sha": "6e5e32ea5b62a86ce136a507a2dfa7bb436aea5d"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
