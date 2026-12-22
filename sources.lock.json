@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:37:05.385Z",
+  "updatedAt": "2026-12-22T13:11:48.628Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
-      "commitDate": "2026-12-22T08:05:36+07:00",
+      "sha": "1752d28c14474ef8e2240e8732898e0fe8de7c71",
+      "commitDate": "2026-12-22T20:04:49+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
-      "commitDate": "2026-12-19T23:24:46Z",
-      "fileCount": 343
+      "sha": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+      "commitDate": "2026-12-22T04:30:01Z",
+      "fileCount": 344
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -48,9 +48,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "bb6b351ea78e1ec8d97590050b3cd31cf2718df4",
-      "commitDate": "2026-12-18T22:35:18+08:00",
-      "fileCount": 79
+      "sha": "f774bf8a2d348cd16c924f43e25b8b638ec45c1d",
+      "commitDate": "2026-12-22T21:02:01+08:00",
+      "fileCount": 80
     },
     "ecc-visual-pack": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
-      "commitDate": "2026-12-21T12:24:16-05:00",
+      "sha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+      "commitDate": "2026-12-22T06:17:20-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "58e333ce3675c97019185bc10def6869eba502f5"
+      "sha": "b8844efa92d92e3e9802b16871fcdfcc80d18284"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -130,7 +130,7 @@
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "9743fa54f920249a594305c9306e8204b6dbeaf7"
+      "sha": "ef83808fcbf0824361c656df229b41ba2d5bb9a4"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
@@ -142,7 +142,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "b13ca521ef61ef05e1ec08b9535d45e082168c6d"
+      "sha": "4b22f8baf30548409000fb1ce59d00d634ccd4b6"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
