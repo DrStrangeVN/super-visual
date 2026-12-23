@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:11:48.628Z",
+  "updatedAt": "2026-12-23T12:53:06.677Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "commitDate": "2026-12-04T09:28:56-08:00",
+      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "commitDate": "2026-12-22T19:49:57Z",
       "fileCount": 90
     },
     "brand-banner-pro": {
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1752d28c14474ef8e2240e8732898e0fe8de7c71",
-      "commitDate": "2026-12-22T20:04:49+07:00",
+      "sha": "8b5fb8cac306bca82d2842e99231f3ff561955ef",
+      "commitDate": "2026-12-23T14:04:49+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
-      "commitDate": "2026-12-22T04:30:01Z",
-      "fileCount": 344
+      "sha": "aadb0331b392a43329d6bae45f5976e22a519a24",
+      "commitDate": "2026-12-22T19:59:32Z",
+      "fileCount": 350
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
-      "commitDate": "2026-12-22T06:17:20-05:00",
+      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "commitDate": "2026-12-23T07:51:01-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -88,8 +88,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ad7935d9a1972c81b87fa00deb27869b0524e371",
-      "commitDate": "2026-12-17T10:38:29+01:00",
+      "sha": "1669da81bba5c8ee901c4245d738c8e637b511c5",
+      "commitDate": "2026-12-23T13:27:12+01:00",
       "fileCount": 24
     },
     "logo-generator": {
@@ -118,31 +118,31 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "b8844efa92d92e3e9802b16871fcdfcc80d18284"
+      "sha": "14c73e93c1f779d9fdecbc7b920b4415ff1256de"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "49a92fbb879509072b206e686fdd7102d0a2563e"
+      "sha": "46798d09cc22198ed0f42b924fa1bdff7613a1ad"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "ef83808fcbf0824361c656df229b41ba2d5bb9a4"
+      "sha": "c2afe49b0c37eef1983e65fc6a4a15d873a1fd0c"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "b2a132a7c9779729298087e3ac9e5b2938da6d59"
+      "sha": "82eebb352b0537f4a4d4b2d8a445d6695f8aa704"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "4b22f8baf30548409000fb1ce59d00d634ccd4b6"
+      "sha": "92e9f3192b35c5ef10375626234e68bf29afde52"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "aee2148942ad6520dcb21a30dccdccee95ab2fb0"
+      "sha": "843e5a8571e625c2c4e80de211e266495e708427"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
