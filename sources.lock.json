@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:32:44.524Z",
+  "updatedAt": "2026-12-24T12:57:48.938Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "96cb393334889490f551333ebbc0257852df712e",
-      "commitDate": "2026-12-23T23:04:40+07:00",
+      "sha": "813772fca40395c162d07851e652ce9f01d1c0f1",
+      "commitDate": "2026-12-24T17:05:51+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -48,9 +48,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "f774bf8a2d348cd16c924f43e25b8b638ec45c1d",
-      "commitDate": "2026-12-22T21:02:01+08:00",
-      "fileCount": 80
+      "sha": "0ec0897c28f39a4d73f0e449d261a32c3658be06",
+      "commitDate": "2026-12-24T13:11:09+08:00",
+      "fileCount": 81
     },
     "ecc-visual-pack": {
       "type": "git",
@@ -124,7 +124,7 @@
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "a2879153191267dacc66b8d50447cd7bc35ddd66"
+      "sha": "546754f6751888ed7fdecb1296278b9a51f80d02"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "a061eb7e6c9f64160784e833d5df617c445c0ea7"
+      "sha": "e5c9f6d49cc6f39f1e398b029fef489cf3ae4ed7"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "d08bae066591076d8a77abf5b834ad19b91ea9c2"
+      "sha": "41e156d176b75d011ee501fadce87c985097aa38"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
