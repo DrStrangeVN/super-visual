@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:57:48.938Z",
+  "updatedAt": "2026-12-25T01:35:57.683Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "813772fca40395c162d07851e652ce9f01d1c0f1",
-      "commitDate": "2026-12-24T17:05:51+07:00",
+      "sha": "b3e87f8afed9e67261a0b35991abff1385977e13",
+      "commitDate": "2026-12-25T08:04:51+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "14c73e93c1f779d9fdecbc7b920b4415ff1256de"
+      "sha": "b9c64686ba6749f9a7311d63aa196730a6c84e3b"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "546754f6751888ed7fdecb1296278b9a51f80d02"
+      "sha": "1016788d5b142b9aa28f9d910bbc4a1507288a64"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "e5c9f6d49cc6f39f1e398b029fef489cf3ae4ed7"
+      "sha": "3f27c09f465875a97bf62a626fb3fbbb6489ff23"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "92e9f3192b35c5ef10375626234e68bf29afde52"
+      "sha": "d12716834ef2abe45c351e72f023ab69b6738fe2"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "a3ca81c096c110db568eda70e812ec5ebdbc2313"
+      "sha": "18c4a9055bb4de3b13cf233a1cc11970ebefe2c5"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
