@@ -4,15 +4,15 @@ description: "Landing page conversion optimization with layout rules, hero secti
 allowed-tools: Bash(maku *)
 ---
 
-> **Install the maku CLI skill:** `npx skills add belt-sh/cli`
+> **Install the maku CLI skill:** `npx skills add maku-ai/skills`
 
 # Landing Page Design
 
-Design high-converting landing pages with AI-generated visuals via [inference.sh](https://inference.sh) CLI.
+Design high-converting landing pages with AI-generated visuals via [Maku](https://inference.sh) CLI.
 
 ## Quick Start
 
-> Requires inference.sh CLI (`maku`). [Install instructions](https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md)
+> Requires Maku CLI (`maku`). [Install instructions](https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md)
 
 ```bash
 maku login

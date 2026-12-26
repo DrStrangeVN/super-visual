@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:36:28.278Z",
+  "updatedAt": "2026-12-26T12:07:32.685Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "90e9891cddb678badb49465bb1ebf26bdb868f07",
-      "commitDate": "2026-12-26T08:07:16+07:00",
+      "sha": "05005b894a4aea3a95158811623df70d3e7ce00d",
+      "commitDate": "2026-12-26T14:08:40+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "c1f3c6d4cc201e71dbb295b40f06eb2963fe76f0",
-      "commitDate": "2026-12-25T18:54:07+08:00",
+      "sha": "64032d259abf538cd31233abb202ee51c4b0519f",
+      "commitDate": "2026-12-26T09:53:46+08:00",
       "fileCount": 81
     },
     "ecc-visual-pack": {
@@ -88,8 +88,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1669da81bba5c8ee901c4245d738c8e637b511c5",
-      "commitDate": "2026-12-23T13:27:12+01:00",
+      "sha": "8166180a5baae0a19e90be39c25cf99ed547722a",
+      "commitDate": "2026-12-26T08:16:15+01:00",
       "fileCount": 24
     },
     "logo-generator": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "f32f6866715f159c76792b01d123b0b8f2da9091"
+      "sha": "47750ff363b6e12f946aca47bf6774af8a8c552d"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "efc0afb71e069b6d08de81f0162ec85b1105b0b4"
+      "sha": "14369d8208f7bcb1857951a5bfd02f9827a83336"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "ddb6cff509585f025cf1e1c97aa530eb81ab8fc0"
+      "sha": "b48d7079d076a70a0802316588575e80f9f9faa5"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "1955fc7fbc8b4349c7251ebbd1fbca28a0f8368a"
+      "sha": "fd65c748413112487075f0dd7b5c38146c118aaa"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
