@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:50:19.458Z",
+  "updatedAt": "2026-12-26T01:36:28.278Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e9d49eefb2d06d74e558456a66f664bd4c3e9486",
-      "commitDate": "2026-12-25T17:07:44+07:00",
+      "sha": "90e9891cddb678badb49465bb1ebf26bdb868f07",
+      "commitDate": "2026-12-26T08:07:16+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "fb17bceae41d5b3acdec1048236b21c2d7ad096b"
+      "sha": "f32f6866715f159c76792b01d123b0b8f2da9091"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "c63e2452e25a495459f46f63b368ff1fa02f991d"
+      "sha": "efc0afb71e069b6d08de81f0162ec85b1105b0b4"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "fd72f1bc5b8bee885999da53f07c75d48300058c"
+      "sha": "ddb6cff509585f025cf1e1c97aa530eb81ab8fc0"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "41e156d176b75d011ee501fadce87c985097aa38"
+      "sha": "1955fc7fbc8b4349c7251ebbd1fbca28a0f8368a"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
