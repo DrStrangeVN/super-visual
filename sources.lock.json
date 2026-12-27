@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:37:08.365Z",
+  "updatedAt": "2026-12-27T12:22:04.534Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6ee57c6a2942d0ab868b022229f5a20c306e9f9a",
-      "commitDate": "2026-12-26T17:07:47+01:00",
+      "sha": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
+      "commitDate": "2026-12-27T08:07:35+01:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -88,8 +88,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "8166180a5baae0a19e90be39c25cf99ed547722a",
-      "commitDate": "2026-12-26T08:16:15+01:00",
+      "sha": "1cab7edf0c80983dd283d92400c15b892866cc87",
+      "commitDate": "2026-12-27T09:46:37+01:00",
       "fileCount": 24
     },
     "logo-generator": {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "39ae5b5aa371d0df498b61adfb214f16d663c56e"
+      "sha": "0766ba984d0a186cfb4e7a2131b055789c2b3b83"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
@@ -136,7 +136,7 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "f94ad09d0e124df26335c211adaf0977370a3d3d"
+      "sha": "b2939f6174911b6c4c6c73e1dde5fc1d0f3caf26"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
