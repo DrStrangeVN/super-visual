@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:36:21.423Z",
+  "updatedAt": "2026-12-28T15:06:49.807Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
-      "commitDate": "2026-12-23T07:51:01-05:00",
+      "sha": "1ac9ecb1785281ed310d049b8561e09f8df6888e",
+      "commitDate": "2026-12-28T08:19:49-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "cdb0e61c9bacd5f90ed890f26692f1308aefbbc1"
+      "sha": "8a26e6ec6006f4263e35dbe3aca844bf38b68ddc"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "0d79a4bb4c10e0df2cc7217f11b9975251aea25a"
+      "sha": "d6e6e6d1f061aac503bfa3dcb37367d89264f025"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "29eb12125fb41678a141ffaea41e07256d4096ca"
+      "sha": "988542c70ce4dfccd2f4e9a29f5abfce294084ee"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "d12716834ef2abe45c351e72f023ab69b6738fe2"
+      "sha": "89204a69c8cfa63369fdf300cd89540144ec69be"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/linebender/resvg.git",
       "branch": "main",
       "role": "High-precision Rust SVG-to-PNG renderer",
-      "sha": "fd65c748413112487075f0dd7b5c38146c118aaa"
+      "sha": "d41a95de76ff69987529b0e1d1d04f510a613bb7"
     },
     "sharp": {
       "repo": "https://github.com/lovell/sharp.git",
