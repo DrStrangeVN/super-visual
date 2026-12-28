@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:22:04.534Z",
+  "updatedAt": "2026-12-28T01:36:21.423Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
-      "commitDate": "2026-12-27T08:07:35+01:00",
+      "sha": "336a501bafa5d34c3d91f39b45d35636d410252b",
+      "commitDate": "2026-12-27T23:07:14+01:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -118,25 +118,25 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "0766ba984d0a186cfb4e7a2131b055789c2b3b83"
+      "sha": "cdb0e61c9bacd5f90ed890f26692f1308aefbbc1"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "333be5796775f0124272cb8431652b3b537694a0"
+      "sha": "0d79a4bb4c10e0df2cc7217f11b9975251aea25a"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "c2afe49b0c37eef1983e65fc6a4a15d873a1fd0c"
+      "sha": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "b2939f6174911b6c4c6c73e1dde5fc1d0f3caf26"
+      "sha": "29eb12125fb41678a141ffaea41e07256d4096ca"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
