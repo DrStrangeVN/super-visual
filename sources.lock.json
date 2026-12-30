@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:13:55.608Z",
+  "updatedAt": "2026-12-30T01:46:37.529Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "917cb1c9ad547d7a30fa8be2cfbc2e94ec5c49cb",
-      "commitDate": "2026-12-28T19:39:36Z",
+      "sha": "023cd7ad047b234c92ce11c769406301f55d9db1",
+      "commitDate": "2026-12-29T17:08:58Z",
       "fileCount": 353
     },
     "dnd-visual-pack": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "497d8f76ea1a92777c8679e9bfa2a5b83fe7677b"
+      "sha": "1012f9f6e8bfd7a10220d829685c017e05d5012f"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "de0e80569dac123b2a479f451ca636ed4cd4f384"
+      "sha": "0b7ed1b71debc193fb0eec20a5b6df1ffba1db31"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "a2581ff370c214e2c74cd7b195355642769d19f3"
+      "sha": "9d7724bd15ce31c3adc550340f9fa02e519399f8"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "1d16b099be8dbc5d60722aa19c073d429769e5ca"
+      "sha": "2be8263e72a5ec3b8ca07b4b64ed5385a5a545b5"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
