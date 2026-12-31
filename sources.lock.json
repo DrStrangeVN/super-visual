@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:36:52.444Z",
+  "updatedAt": "2026-12-31T13:40:19.677Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
-      "commitDate": "2026-12-30T11:17:00-05:00",
+      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "commitDate": "2026-12-31T03:51:19-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,13 +118,13 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "5a91ba51de01097a7fda0d5ead19d8cddb384794"
+      "sha": "7f69b8c371cecb5a5425229c7e9d410bbf37bdcc"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "bf6bd3e396861b3cfb019c4cbba97c26b3cdb716"
+      "sha": "7e55de5aeaf94057ab3a69d78420917f7e07f4a9"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
@@ -136,19 +136,19 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "a0216ece32ac19da3a3ad13e50d659a7a0c0960b"
+      "sha": "c602c7c35a22d97ee4ed90d7a1c515d73bd80c2e"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "6f86565e1bb5cd31eac606e87aa40369bf71b652"
+      "sha": "3a60c05e8923a2a8467d197a3d1d8ab0adc75ae1"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
       "branch": "master",
       "role": "CLI renderer for Mermaid flowcharts, sequence & ERD diagrams",
-      "sha": "1423a0d7967d275a9d360ba0617f569550827c8b"
+      "sha": "af9f7829e4b742473014f7d1186d36e3b1585190"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "9d35c7f25c60ed8ac4ca3e7cca9c0c5d0387a39d"
+      "sha": "6e2aeadcddfd0154008f61b64ac600a9d64c97f4"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
