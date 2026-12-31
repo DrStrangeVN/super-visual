@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:25:01.385Z",
+  "updatedAt": "2026-12-31T01:36:52.444Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -28,9 +28,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "53c31583f133f4688563c1801725712152f3729f",
-      "commitDate": "2026-12-30T05:47:10Z",
-      "fileCount": 353
+      "sha": "faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f",
+      "commitDate": "2026-12-30T22:48:41Z",
+      "fileCount": 356
     },
     "dnd-visual-pack": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "20601d77d71c3a2b67ce175f622610251143ff4e",
-      "commitDate": "2026-12-30T08:00:24-05:00",
+      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+      "commitDate": "2026-12-30T11:17:00-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -136,13 +136,13 @@
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "a874673c80b11fe4609b355a43e5d1c2963df73a"
+      "sha": "a0216ece32ac19da3a3ad13e50d659a7a0c0960b"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Minimal uniform stroke SVG icon set",
-      "sha": "4f9b20f291bdc153b044a05e6a64b3e3f4494341"
+      "sha": "6f86565e1bb5cd31eac606e87aa40369bf71b652"
     },
     "mermaid-cli": {
       "repo": "https://github.com/mermaid-js/mermaid-cli.git",
@@ -160,7 +160,7 @@
       "repo": "https://github.com/danielgatis/rembg.git",
       "branch": "main",
       "role": "AI background removal CLI & Python library",
-      "sha": "cf7b4a34f5dd406305f01dccd5a65f01560c1954"
+      "sha": "9d35c7f25c60ed8ac4ca3e7cca9c0c5d0387a39d"
     },
     "resvg": {
       "repo": "https://github.com/linebender/resvg.git",
