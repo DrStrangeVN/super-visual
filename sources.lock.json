@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:11:09.352Z",
+  "updatedAt": "2027-01-02T12:48:34.892Z",
   "engines": {
     "anthropic-visual": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
-      "commitDate": "2026-12-29T05:06:52+01:00",
+      "sha": "4904191fb2b6a56c90d6b8cd10c50462a578dd29",
+      "commitDate": "2027-01-02T14:04:44+07:00",
       "fileCount": 22
     },
     "diagram-design": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "72d0fe2643fa32c3f985304b926201df52b23c6e",
-      "commitDate": "2027-01-01T07:58:44-05:00",
+      "sha": "e5e497c2be90cdb09475a470ab25b2eee4df7840",
+      "commitDate": "2027-01-02T07:16:18-05:00",
       "fileCount": 16
     },
     "excalidraw-diagram": {
@@ -118,25 +118,25 @@
       "repo": "https://github.com/terrastruct/d2.git",
       "branch": "master",
       "role": "Modern declarative software architecture diagramming language",
-      "sha": "7f69b8c371cecb5a5425229c7e9d410bbf37bdcc"
+      "sha": "dcbda5cedf8998dc6ea5103b9e74bb440f9e2fb1"
     },
     "drawio-mcp": {
       "repo": "https://github.com/jgraph/drawio-mcp.git",
       "branch": "main",
       "role": "Official Draw.io MCP server for technical architecture diagrams",
-      "sha": "1c5568fb7c36876ab47f405d9fde7695dbb31fcd"
+      "sha": "14d1451db8337667d5feda8cc349cc0bffae333d"
     },
     "excalidraw": {
       "repo": "https://github.com/excalidraw/excalidraw.git",
       "branch": "master",
       "role": "Hand-drawn whiteboard diagram engine",
-      "sha": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e"
+      "sha": "110cc7c67edcaa99c579dc66c5f89ee1d2a74042"
     },
     "imagemagick": {
       "repo": "https://github.com/ImageMagick/ImageMagick.git",
       "branch": "main",
       "role": "Batch image conversion, CMYK profile transform & PDF prepress CLI",
-      "sha": "d0981f9b83be7cd2eb8034b0983def979c68c6d4"
+      "sha": "8f6ad7bfe1eebde9d57b048b5effc03394b2d2fc"
     },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
